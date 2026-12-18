@@ -1,0 +1,14 @@
+quantity,value,note,ci_low,ci_high
+"Clogit OR/degC, published 20,000-group sample (statsmodels refit)",1.1137658107569435,"66,658 rows",,
+"Clogit OR/degC, same sample, vectorised exact clogit",1.1137678883483506,"city sandwich SE(logOR) 0.0044, G=29",1.1037155549497562,1.123911775595492
+"Clogit OR/degC, ALL discordant groups",1.1137739739233714,"171,816 groups, 576,217 rows; city sandwich t(28)",1.1041513942497807,1.1234804135097032
+"Clogit OR/degC, ALL discordant groups, excluding halted editions",1.1073850364503326,"167,580 groups",1.094535923688014,1.1203849891213338
+"LPM within-runner slope, all same-city rows (pp/degC)",1.552143239897596,,,
+"LPM within-runner slope, discordant groups only (pp/degC)",3.0420095612708273,,,
+Discordant share of residual within-group exposure variance,0.5100847837269498,discordant rows 42.035% of same-city rows,,
+Identity check: b_disc(FWL) x share (pp/degC),1.5521432398976025,b_disc(FWL)=3.0429; equals the all-row slope exactly,,
+"Clogit-implied AME, discordant rows (pp/degC)",2.2262187246388105,alpha_g solved per group given beta; known small-T plug-in bias,,
+"Clogit-implied AME, all same-city rows (pp/degC; concordant = 0)",0.935783465047192,,,
+OR implied by +1.5521 pp at 24.65% baseline,1.0853215569025398,,,
+pp implied by OR 1.1138 at 24.65% baseline,2.056020718607826,,,
+log-OR ratio clogit / LPM-implied,1.3163464942412597,,,

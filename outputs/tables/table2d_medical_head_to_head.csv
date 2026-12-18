@@ -1,0 +1,9 @@
+endpoint,comparison,n_editions,rho_dynamic,rho_static_start,delta_rho_dyn_minus_static,delta_rho_ci_low,delta_rho_ci_high,rr_dynamic,rr_static_start,aic_dynamic,aic_static_start,delta_aic_dyn_minus_static,fallback_note
+Full-Race EMS Transports,Dynamic Mean vs Static Start WBGT,11,0.582,0.791,-0.209,-0.694,0.065,1.15,1.154,110.43,104.91,5.53,dyn=none;static=none
+Full-Race EMS Transports,Dynamic Mean vs Static Start WBGT (+ C(city) FE),11,,,,,,1.152,1.15,105.77,103.69,2.07,dyn=none;static=none
+Full-Race EMS Transports,Dynamic Peak vs Static Start WBGT,11,0.518,0.791,-0.273,-0.849,0.103,1.126,1.154,114.63,104.91,9.72,dyn=none;static=none
+Full-Race EMS Transports,Dynamic Peak vs Static Start WBGT (+ C(city) FE),11,,,,,,1.151,1.15,107.05,103.69,3.35,dyn=none;static=none
+All-Tents Encounters,Dynamic Mean vs Static Start WBGT,7,0.643,0.679,-0.036,-0.302,0.0,1.137,1.12,121.11,119.58,1.53,dyn=none;static=none
+All-Tents Encounters,Dynamic Mean vs Static Start WBGT (+ C(city) FE),7,,,,,,1.039,1.047,,,,dyn=df_nb_le_2(df=2);static=df_nb_le_2(df=2)
+All-Tents Encounters,Dynamic Peak vs Static Start WBGT,7,0.607,0.679,-0.071,-0.6,0.471,1.119,1.12,122.09,119.58,2.52,dyn=none;static=none
+All-Tents Encounters,Dynamic Peak vs Static Start WBGT (+ C(city) FE),7,,,,,,1.037,1.047,,,,dyn=df_nb_le_2(df=2);static=df_nb_le_2(df=2)

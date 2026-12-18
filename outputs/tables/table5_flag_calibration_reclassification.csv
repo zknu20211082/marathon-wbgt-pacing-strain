@@ -1,0 +1,28 @@
+scheme,category,n_editions,n_cities,n_runners,share_pct,mean_dyn_wbgt_c,mean_peak_wbgt_c,lrpd25_pct,lrpd35_pct,mean_excess_fade_city_pct,rr_vs_lowest
+Current ACSM (Static Wave-1 Start WBGT),Green (<18°C),244,30,4672000,94.17,14.2,15.91,23.05,10.77,4.35,1.0
+Current ACSM (Static Wave-1 Start WBGT),Yellow (18–23°C),16,9,260979,5.26,22.69,23.93,38.67,22.4,9.76,1.678
+Current ACSM (Static Wave-1 Start WBGT),Red (23–28°C),3,3,28133,0.57,23.11,24.44,26.36,12.36,,1.144
+Current ACSM (Runner Dynamic Peak WBGT),Green (<18°C),192,29,3257139,65.65,12.27,13.65,20.29,9.15,3.18,1.0
+Current ACSM (Runner Dynamic Peak WBGT),Yellow (18–23°C),105,30,1169613,23.58,18.15,20.26,27.04,12.97,7.15,1.333
+Current ACSM (Runner Dynamic Peak WBGT),Red (23–28°C),37,17,531743,10.72,21.93,24.5,38.95,21.66,8.52,1.92
+Current ACSM (Runner Dynamic Peak WBGT),Black (≥28°C),1,1,2617,0.05,25.26,28.57,36.57,16.28,,1.803
+"Proposed 5-Tier Dynamic Mean WBGT (Raw Pooled, 32 Cities)",Tier 1 Green (<14°C),143,26,2189269,44.13,10.84,12.3,18.96,8.48,2.57,1.0
+"Proposed 5-Tier Dynamic Mean WBGT (Raw Pooled, 32 Cities)",Tier 2 Caution (14–18°C),143,30,1626020,32.78,15.75,17.48,23.81,11.17,5.24,1.255
+"Proposed 5-Tier Dynamic Mean WBGT (Raw Pooled, 32 Cities)",Tier 3 Warning (18–21°C),77,27,702286,14.16,19.28,21.48,30.66,15.24,7.91,1.617
+"Proposed 5-Tier Dynamic Mean WBGT (Raw Pooled, 32 Cities)",Tier 4 High Risk (21–24°C),32,15,394140,7.94,22.35,24.09,36.16,19.06,7.44,1.907
+"Proposed 5-Tier Dynamic Mean WBGT (Raw Pooled, 32 Cities)",Tier 5 Extreme (≥24°C),7,5,49397,1.0,24.92,27.0,50.73,32.02,16.09,2.675
+"Proposed 5-Tier Runner-Airflow Sensitivity (S9e u2>=1.5 m/s, non-ISO-7243, 32 Cities)",Tier 1 Green (<14°C),146,26,2316900,46.7,11.05,12.52,19.07,8.54,2.63,1.0
+"Proposed 5-Tier Runner-Airflow Sensitivity (S9e u2>=1.5 m/s, non-ISO-7243, 32 Cities)",Tier 2 Caution (14–18°C),147,30,1569709,31.64,15.99,17.79,24.2,11.43,5.46,1.269
+"Proposed 5-Tier Runner-Airflow Sensitivity (S9e u2>=1.5 m/s, non-ISO-7243, 32 Cities)",Tier 3 Warning (18–21°C),72,27,745300,15.02,19.75,21.93,31.69,15.82,7.78,1.662
+"Proposed 5-Tier Runner-Airflow Sensitivity (S9e u2>=1.5 m/s, non-ISO-7243, 32 Cities)",Tier 4 High Risk (21–24°C),29,13,288449,5.81,22.47,23.89,36.23,19.12,7.78,1.9
+"Proposed 5-Tier Runner-Airflow Sensitivity (S9e u2>=1.5 m/s, non-ISO-7243, 32 Cities)",Tier 5 Extreme (≥24°C),6,4,40754,0.82,25.07,27.14,55.94,36.71,19.19,2.934
+"Proposed 5-Tier Dynamic Mean WBGT (Non-Tropical 29 Cities, excl. Singapore/Honolulu/Dubai)",Tier 1 Green (<14°C),142,25,2188199,45.14,10.84,12.29,18.96,8.47,2.57,1.0
+"Proposed 5-Tier Dynamic Mean WBGT (Non-Tropical 29 Cities, excl. Singapore/Honolulu/Dubai)",Tier 2 Caution (14–18°C),137,29,1619364,33.4,15.75,17.47,23.77,11.14,5.22,1.254
+"Proposed 5-Tier Dynamic Mean WBGT (Non-Tropical 29 Cities, excl. Singapore/Honolulu/Dubai)",Tier 3 Warning (18–21°C),72,26,697529,14.39,19.29,21.48,30.57,15.18,7.85,1.612
+"Proposed 5-Tier Dynamic Mean WBGT (Non-Tropical 29 Cities, excl. Singapore/Honolulu/Dubai)",Tier 4 High Risk (21–24°C),25,13,310005,6.39,22.17,23.95,32.95,15.78,7.44,1.738
+"Proposed 5-Tier Dynamic Mean WBGT (Non-Tropical 29 Cities, excl. Singapore/Honolulu/Dubai)",Tier 5 Extreme (≥24°C),3,3,32816,0.68,25.12,27.09,57.09,37.3,16.09,3.011
+Proposed 5-Tier Dynamic Mean WBGT (Excl. Halted Chicago 2007 / Boston 2013),Tier 1 Green (<14°C),143,26,2189269,44.5,10.84,12.3,18.96,8.48,2.57,1.0
+Proposed 5-Tier Dynamic Mean WBGT (Excl. Halted Chicago 2007 / Boston 2013),Tier 2 Caution (14–18°C),142,30,1608504,32.7,15.76,17.5,23.93,11.24,5.27,1.262
+Proposed 5-Tier Dynamic Mean WBGT (Excl. Halted Chicago 2007 / Boston 2013),Tier 3 Warning (18–21°C),77,27,702286,14.28,19.28,21.48,30.66,15.24,7.91,1.617
+Proposed 5-Tier Dynamic Mean WBGT (Excl. Halted Chicago 2007 / Boston 2013),Tier 4 High Risk (21–24°C),31,15,394099,8.01,22.35,24.09,36.16,19.06,7.44,1.907
+Proposed 5-Tier Dynamic Mean WBGT (Excl. Halted Chicago 2007 / Boston 2013),Tier 5 Extreme (≥24°C),6,4,25433,0.52,24.4,26.63,34.08,17.63,7.58,1.797

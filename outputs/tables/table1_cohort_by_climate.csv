@@ -1,0 +1,8 @@
+climate_zone,n_cities,n_editions,n_runners,pct_female_all,pct_female_known,pct_sex_unknown,mean_age,pct_age_missing,pct_p1_t20,median_finish_min,mean_start_wbgt,mean_dyn_wbgt,mean_peak_wbgt,mean_delta_wbgt,n_city_ref,pct_with_city_cool_ref,mean_excess_fade_city_pct,mean_excess_fade_pct,lrpd25_pct,lrpd25_uniform_t10_pct
+Highland Subtropical,1,3,64681,30.2,30.2,0.0,37.8,0.0,0.0,288.2,13.17,20.53,23.81,10.64,0,0.0,,14.82,51.59,54.21
+Humid Continental,3,35,1118895,44.3,44.5,0.4,39.3,0.1,100.0,254.1,10.14,13.79,15.75,5.61,1118895,100.0,4.41,4.09,24.32,28.07
+Humid Subtropical,5,41,1062508,40.8,40.9,0.0,40.3,0.0,98.5,270.6,10.57,13.13,14.49,3.92,1062508,100.0,3.2,5.07,28.75,34.33
+Mediterranean / Warm,4,28,374385,18.3,18.4,0.1,43.9,42.8,71.2,240.8,10.87,15.29,17.68,6.81,267498,71.4,5.94,3.79,18.52,19.46
+Nordic / Cool Temperate,4,26,208485,26.6,26.6,0.0,37.9,13.6,99.9,241.5,15.26,16.46,17.29,2.03,126443,60.6,5.22,2.33,19.59,21.68
+Temperate Oceanic,12,117,2018959,27.1,27.3,0.8,41.7,7.1,95.8,246.5,11.68,15.11,16.69,5.01,2012545,99.7,5.02,2.54,20.44,23.77
+Tropical / Hot Arid,3,13,113199,31.1,37.5,17.1,41.5,1.7,18.9,344.9,21.29,22.58,24.53,3.24,12483,11.0,11.62,11.79,45.3,47.19

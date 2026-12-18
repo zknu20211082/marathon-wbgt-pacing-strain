@@ -1,0 +1,9 @@
+validation_test,n_editions,n_cities,bias_ds_minus_era5_c,mae_c,rmse_c,pearson_r,n_pos_ge18,sens_ge18_pct,spec_ge18_pct,acc_ge18_pct,kappa_ge18,pred_prev_ge18_pct,obs_prev_ge18_pct,n_pos_ge21,sens_ge21_pct,spec_ge21_pct,acc_ge21_pct,kappa_ge21,pred_prev_ge21_pct,obs_prev_ge21_pct
+"LOEO Daily ERA5 Downscaler vs Exact Hourly ERA5 (Peak WBGT, all 263 eds)",263,32,-0.245,0.694,1.05,0.974,98,90.8,98.8,95.8,0.909,34.6,37.3,48,77.1,99.5,95.4,0.834,14.4,18.3
+"LOEO Ablation: Daily ERA5 Downscaler (No Shrinkage m=0, Peak WBGT, 263 eds)",263,32,-0.245,0.714,1.087,0.9719,98,89.8,98.8,95.4,0.901,34.2,37.3,48,77.1,99.5,95.4,0.834,14.4,18.3
+"LOEO Daily ERA5 Downscaler vs Exact Hourly ERA5 (Mean WBGT, all 263 eds)",263,32,-0.271,0.705,0.971,0.9744,61,83.6,98.5,95.1,0.855,20.5,23.2,19,68.4,100.0,97.7,0.801,4.9,7.2
+"LOEO Daily NASA POWER Downscaler vs Exact Hourly ERA5 (Peak WBGT, 2005-2025 full overlap)",251,32,-0.551,1.141,1.501,0.9499,89,84.3,99.4,94.0,0.865,30.3,35.5,44,56.8,99.5,92.0,0.672,10.4,17.5
+"LOEO Daily NASA POWER + 5-Fold City-CV OOF Uniform +delta Calibration (Peak WBGT, 2005-2025)",251,32,0.017,1.097,1.422,0.9477,89,87.6,94.4,92.0,0.825,34.7,35.5,44,81.8,98.6,95.6,0.841,15.5,17.5
+"LOEO Daily NASA POWER + 5-Fold City-CV OOF Quantile Mapping (Peak WBGT, 2005-2025)",251,32,0.052,1.165,1.468,0.9463,89,89.9,92.6,91.6,0.819,36.7,35.5,44,84.1,98.1,95.6,0.844,16.3,17.5
+"LOEO Daily NASA POWER Downscaler vs Exact Hourly ERA5 (Mean WBGT, 2005-2025 full overlap)",251,32,-0.539,1.166,1.466,0.9435,55,67.3,97.4,90.8,0.707,16.7,21.9,17,58.8,99.6,96.8,0.698,4.4,6.8
+"LOEO Daily NASA POWER Downscaler vs Exact Hourly ERA5 (Peak WBGT, 2005-2014 baseline overlap)",56,14,-0.361,1.179,1.469,0.9638,14,85.7,100.0,96.4,0.9,21.4,25.0,8,75.0,97.9,94.6,0.769,12.5,14.3

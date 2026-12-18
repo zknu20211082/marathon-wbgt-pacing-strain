@@ -1,0 +1,5 @@
+scope,predictor,n_editions,spearman_rho,exact_perm_p
+"Pooled strict-DNF editions (n=5, cities=['Cologne', 'Madrid'])",Dynamic Mean WBGT (°C),5,0.6,0.35
+"Pooled strict-DNF editions (n=5, cities=['Cologne', 'Madrid'])",Static Start WBGT (°C),5,0.8,0.1333
+"Pooled strict-DNF editions (n=5, cities=['Cologne', 'Madrid'])",LRPD25 (%),5,0.9,0.0833
+Within-city Cologne,Dynamic Mean WBGT (°C),4,0.8,0.3333

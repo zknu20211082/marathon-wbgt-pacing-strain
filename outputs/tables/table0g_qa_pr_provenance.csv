@@ -1,0 +1,188 @@
+source,edition_id,city,year,flag,n_rows
+pending_review,28,Austin,2019,wheelchair_handcycle_published_category,2
+qa_row_flag_total,-1,ALL_MATCHED,0,split_nonmonotonic,2043
+qa_row_flag_by_edition,3,Amsterdam,2015,split_nonmonotonic,19
+qa_row_flag_by_edition,22,Auckland,2016,split_nonmonotonic,5
+qa_row_flag_by_edition,23,Auckland,2017,split_nonmonotonic,1
+qa_row_flag_by_edition,24,Auckland,2018,split_nonmonotonic,34
+qa_row_flag_by_edition,25,Auckland,2019,split_nonmonotonic,10
+qa_row_flag_by_edition,28,Austin,2019,split_nonmonotonic,1
+qa_row_flag_by_edition,29,Barcelona,2019,split_nonmonotonic,837
+qa_row_flag_by_edition,30,Barcelona,2025,split_nonmonotonic,1
+qa_row_flag_by_edition,31,Barcelona,2026,split_nonmonotonic,1
+qa_row_flag_by_edition,38,Berlin,2011,split_nonmonotonic,1
+qa_row_flag_by_edition,42,Berlin,2015,split_nonmonotonic,1
+qa_row_flag_by_edition,47,Berlin,2021,split_nonmonotonic,1
+qa_row_flag_by_edition,50,Berlin,2024,split_nonmonotonic,2
+qa_row_flag_by_edition,51,Berlin,2025,split_nonmonotonic,2
+qa_row_flag_by_edition,52,Berlin,2026,split_nonmonotonic,1
+qa_row_flag_by_edition,55,Boston,2014,split_nonmonotonic,3
+qa_row_flag_by_edition,59,Boston,2018,split_nonmonotonic,4
+qa_row_flag_by_edition,60,Boston,2019,split_nonmonotonic,1
+qa_row_flag_by_edition,70,Chicago,2008,split_nonmonotonic,1
+qa_row_flag_by_edition,74,Chicago,2012,split_nonmonotonic,3
+qa_row_flag_by_edition,75,Chicago,2013,split_nonmonotonic,2
+qa_row_flag_by_edition,76,Chicago,2014,split_nonmonotonic,7
+qa_row_flag_by_edition,78,Chicago,2016,split_nonmonotonic,8
+qa_row_flag_by_edition,79,Chicago,2017,split_nonmonotonic,10
+qa_row_flag_by_edition,80,Chicago,2018,split_nonmonotonic,11
+qa_row_flag_by_edition,81,Chicago,2019,split_nonmonotonic,1
+qa_row_flag_by_edition,82,Chicago,2021,split_nonmonotonic,7
+qa_row_flag_by_edition,84,Chicago,2023,split_nonmonotonic,1
+qa_row_flag_by_edition,85,Chicago,2024,split_nonmonotonic,1
+qa_row_flag_by_edition,87,Chicago,2026,split_nonmonotonic,1
+qa_row_flag_by_edition,90,Cologne,2018,split_nonmonotonic,1
+qa_row_flag_by_edition,97,Copenhagen,2014,split_nonmonotonic,11
+qa_row_flag_by_edition,98,Copenhagen,2015,split_nonmonotonic,1
+qa_row_flag_by_edition,103,Copenhagen,2022,split_nonmonotonic,5
+qa_row_flag_by_edition,108,Dubai,2016,split_nonmonotonic,19
+qa_row_flag_by_edition,109,Dubai,2019,split_nonmonotonic,24
+qa_row_flag_by_edition,110,Dubai,2020,split_nonmonotonic,31
+qa_row_flag_by_edition,111,Dubai,2023,split_nonmonotonic,22
+qa_row_flag_by_edition,112,Dubai,2024,split_nonmonotonic,5
+qa_row_flag_by_edition,113,Dubai,2025,split_nonmonotonic,9
+qa_row_flag_by_edition,116,Eindhoven,2011,split_nonmonotonic,4
+qa_row_flag_by_edition,117,Eindhoven,2012,split_nonmonotonic,10
+qa_row_flag_by_edition,118,Eindhoven,2013,split_nonmonotonic,12
+qa_row_flag_by_edition,119,Eindhoven,2014,split_nonmonotonic,89
+qa_row_flag_by_edition,137,Gold Coast,2017,split_nonmonotonic,18
+qa_row_flag_by_edition,140,Gold Coast,2022,split_nonmonotonic,6
+qa_row_flag_by_edition,141,Gold Coast,2023,split_nonmonotonic,2
+qa_row_flag_by_edition,142,Gold Coast,2024,split_nonmonotonic,9
+qa_row_flag_by_edition,155,Helsinki,2016,split_nonmonotonic,1
+qa_row_flag_by_edition,156,Helsinki,2017,split_nonmonotonic,2
+qa_row_flag_by_edition,160,Honolulu,2016,split_nonmonotonic,28
+qa_row_flag_by_edition,162,Honolulu,2022,split_nonmonotonic,402
+qa_row_flag_by_edition,163,Honolulu,2023,split_nonmonotonic,34
+qa_row_flag_by_edition,164,Honolulu,2024,split_nonmonotonic,1
+qa_row_flag_by_edition,165,Honolulu,2025,split_nonmonotonic,1
+qa_row_flag_by_edition,171,London,2021,split_nonmonotonic,1
+qa_row_flag_by_edition,172,London,2022,split_nonmonotonic,1
+qa_row_flag_by_edition,176,London,2026,split_nonmonotonic,1
+qa_row_flag_by_edition,178,Madrid,2014,split_nonmonotonic,2
+qa_row_flag_by_edition,190,Melbourne,2015,split_nonmonotonic,1
+qa_row_flag_by_edition,192,Mexico City,2025,split_nonmonotonic,2
+qa_row_flag_by_edition,195,New York,2007,split_nonmonotonic,7
+qa_row_flag_by_edition,196,New York,2008,split_nonmonotonic,1
+qa_row_flag_by_edition,197,New York,2009,split_nonmonotonic,2
+qa_row_flag_by_edition,198,New York,2010,split_nonmonotonic,1
+qa_row_flag_by_edition,199,New York,2011,split_nonmonotonic,2
+qa_row_flag_by_edition,212,Oslo,2016,split_nonmonotonic,5
+qa_row_flag_by_edition,213,Oslo,2017,split_nonmonotonic,20
+qa_row_flag_by_edition,214,Oslo,2018,split_nonmonotonic,8
+qa_row_flag_by_edition,215,Oslo,2022,split_nonmonotonic,10
+qa_row_flag_by_edition,216,Oslo,2023,split_nonmonotonic,9
+qa_row_flag_by_edition,217,Oslo,2024,split_nonmonotonic,3
+qa_row_flag_by_edition,218,Oslo,2025,split_nonmonotonic,13
+qa_row_flag_by_edition,219,Oslo,2026,split_nonmonotonic,10
+qa_row_flag_by_edition,230,Prague,2019,split_nonmonotonic,2
+qa_row_flag_by_edition,236,Rotterdam,2012,split_nonmonotonic,28
+qa_row_flag_by_edition,241,Rotterdam,2017,split_nonmonotonic,4
+qa_row_flag_by_edition,248,Singapore,2025,split_nonmonotonic,1
+qa_row_flag_by_edition,249,Stockholm,2011,split_nonmonotonic,1
+qa_row_flag_by_edition,251,Stockholm,2024,split_nonmonotonic,1
+qa_row_flag_by_edition,261,Valencia,2014,split_nonmonotonic,12
+qa_row_flag_by_edition,262,Valencia,2015,split_nonmonotonic,14
+qa_row_flag_by_edition,264,Valencia,2017,split_nonmonotonic,85
+qa_row_flag_by_edition,265,Valencia,2018,split_nonmonotonic,1
+qa_row_flag_by_edition,268,Valencia,2022,split_nonmonotonic,2
+qa_row_flag_by_edition,269,Valencia,2023,split_nonmonotonic,1
+qa_row_flag_by_edition,271,Valencia,2025,split_nonmonotonic,5
+qa_row_flag_by_edition,273,Vienna,2023,split_nonmonotonic,2
+qa_row_flag_by_edition,277,Warsaw,2017,split_nonmonotonic,1
+qa_row_flag_by_edition,283,Warsaw,2023,split_nonmonotonic,2
+qa_row_flag_by_edition,287,Washington,2008,split_nonmonotonic,7
+qa_row_flag_by_edition,289,Washington,2010,split_nonmonotonic,6
+qa_row_flag_by_edition,291,Washington,2012,split_nonmonotonic,1
+qa_row_flag_by_edition,292,Washington,2013,split_nonmonotonic,20
+qa_row_flag_by_edition,293,Washington,2014,split_nonmonotonic,8
+qa_row_flag_by_edition,294,Washington,2015,split_nonmonotonic,5
+qa_row_flag_by_edition,295,Washington,2016,split_nonmonotonic,1
+qa_row_flag_by_edition,296,Washington,2017,split_nonmonotonic,5
+qa_row_flag_by_edition,297,Washington,2018,split_nonmonotonic,3
+qa_row_flag_by_edition,298,Washington,2023,split_nonmonotonic,1
+qa_row_flag_total,-1,ALL_MATCHED,0,split_after_finish,16601
+qa_row_flag_by_edition,22,Auckland,2016,split_after_finish,2
+qa_row_flag_by_edition,25,Auckland,2019,split_after_finish,1
+qa_row_flag_by_edition,29,Barcelona,2019,split_after_finish,4546
+qa_row_flag_by_edition,30,Barcelona,2025,split_after_finish,1
+qa_row_flag_by_edition,38,Berlin,2011,split_after_finish,1
+qa_row_flag_by_edition,67,Chicago,2005,split_after_finish,6
+qa_row_flag_by_edition,72,Chicago,2010,split_after_finish,1
+qa_row_flag_by_edition,74,Chicago,2012,split_after_finish,1
+qa_row_flag_by_edition,98,Copenhagen,2015,split_after_finish,1
+qa_row_flag_by_edition,99,Copenhagen,2016,split_after_finish,1
+qa_row_flag_by_edition,106,Copenhagen,2025,split_after_finish,1
+qa_row_flag_by_edition,118,Eindhoven,2013,split_after_finish,1
+qa_row_flag_by_edition,129,Eindhoven,2026,split_after_finish,1879
+qa_row_flag_by_edition,142,Gold Coast,2024,split_after_finish,1
+qa_row_flag_by_edition,155,Helsinki,2016,split_after_finish,1
+qa_row_flag_by_edition,156,Helsinki,2017,split_after_finish,2
+qa_row_flag_by_edition,160,Honolulu,2016,split_after_finish,14
+qa_row_flag_by_edition,162,Honolulu,2022,split_after_finish,5
+qa_row_flag_by_edition,163,Honolulu,2023,split_after_finish,3
+qa_row_flag_by_edition,164,Honolulu,2024,split_after_finish,16
+qa_row_flag_by_edition,178,Madrid,2014,split_after_finish,3
+qa_row_flag_by_edition,191,Mexico City,2024,split_after_finish,7
+qa_row_flag_by_edition,192,Mexico City,2025,split_after_finish,3
+qa_row_flag_by_edition,193,Mexico City,2026,split_after_finish,2
+qa_row_flag_by_edition,194,New York,2006,split_after_finish,311
+qa_row_flag_by_edition,195,New York,2007,split_after_finish,7562
+qa_row_flag_by_edition,196,New York,2008,split_after_finish,1
+qa_row_flag_by_edition,197,New York,2009,split_after_finish,3
+qa_row_flag_by_edition,198,New York,2010,split_after_finish,2
+qa_row_flag_by_edition,206,New York,2019,split_after_finish,2
+qa_row_flag_by_edition,216,Oslo,2023,split_after_finish,3
+qa_row_flag_by_edition,218,Oslo,2025,split_after_finish,1
+qa_row_flag_by_edition,219,Oslo,2026,split_after_finish,1
+qa_row_flag_by_edition,220,Paris,2014,split_after_finish,175
+qa_row_flag_by_edition,221,Paris,2015,split_after_finish,541
+qa_row_flag_by_edition,222,Paris,2016,split_after_finish,375
+qa_row_flag_by_edition,223,Paris,2017,split_after_finish,136
+qa_row_flag_by_edition,224,Paris,2018,split_after_finish,515
+qa_row_flag_by_edition,225,Paris,2019,split_after_finish,25
+qa_row_flag_by_edition,253,Sydney,2017,split_after_finish,1
+qa_row_flag_by_edition,255,Sydney,2019,split_after_finish,1
+qa_row_flag_by_edition,262,Valencia,2015,split_after_finish,12
+qa_row_flag_by_edition,263,Valencia,2016,split_after_finish,4
+qa_row_flag_by_edition,264,Valencia,2017,split_after_finish,4
+qa_row_flag_by_edition,265,Valencia,2018,split_after_finish,12
+qa_row_flag_by_edition,266,Valencia,2019,split_after_finish,2
+qa_row_flag_by_edition,270,Valencia,2024,split_after_finish,1
+qa_row_flag_by_edition,271,Valencia,2025,split_after_finish,4
+qa_row_flag_by_edition,279,Warsaw,2019,split_after_finish,1
+qa_row_flag_by_edition,283,Warsaw,2023,split_after_finish,1
+qa_row_flag_by_edition,284,Warsaw,2024,split_after_finish,2
+qa_row_flag_by_edition,285,Warsaw,2025,split_after_finish,29
+qa_row_flag_by_edition,287,Washington,2008,split_after_finish,1
+qa_row_flag_by_edition,288,Washington,2009,split_after_finish,16
+qa_row_flag_by_edition,289,Washington,2010,split_after_finish,7
+qa_row_flag_by_edition,292,Washington,2013,split_after_finish,22
+qa_row_flag_by_edition,293,Washington,2014,split_after_finish,15
+qa_row_flag_by_edition,294,Washington,2015,split_after_finish,46
+qa_row_flag_by_edition,296,Washington,2017,split_after_finish,267
+qa_row_flag_by_edition,298,Washington,2023,split_after_finish,1
+qa_row_flag_total,-1,ALL_MATCHED,0,finish_equals_earlier_split,38
+qa_row_flag_by_edition,29,Barcelona,2019,finish_equals_earlier_split,8
+qa_row_flag_by_edition,74,Chicago,2012,finish_equals_earlier_split,1
+qa_row_flag_by_edition,129,Eindhoven,2026,finish_equals_earlier_split,3
+qa_row_flag_by_edition,194,New York,2006,finish_equals_earlier_split,2
+qa_row_flag_by_edition,195,New York,2007,finish_equals_earlier_split,16
+qa_row_flag_by_edition,258,Tokyo,2018,finish_equals_earlier_split,7
+qa_row_flag_by_edition,285,Warsaw,2025,finish_equals_earlier_split,1
+qa_row_flag_total,-1,ALL_MATCHED,0,finish_zero,2
+qa_row_flag_by_edition,39,Berlin,2012,finish_zero,1
+qa_row_flag_by_edition,40,Berlin,2013,finish_zero,1
+qa_row_flag_total,-1,ALL_MATCHED,0,finish_faster_than_world_record,58
+qa_row_flag_by_edition,0,Amsterdam,2012,finish_faster_than_world_record,1
+qa_row_flag_by_edition,1,Amsterdam,2013,finish_faster_than_world_record,1
+qa_row_flag_by_edition,2,Amsterdam,2014,finish_faster_than_world_record,3
+qa_row_flag_by_edition,3,Amsterdam,2015,finish_faster_than_world_record,8
+qa_row_flag_by_edition,85,Chicago,2024,finish_faster_than_world_record,41
+qa_row_flag_by_edition,94,Cologne,2024,finish_faster_than_world_record,1
+qa_row_flag_by_edition,176,London,2026,finish_faster_than_world_record,3
+reconciliation,-1,ALL_MATCHED,0,TOTAL_UNIQUE_QA_ROWS,17877
+reconciliation,-1,ALL_MATCHED,0,TOTAL_QA_FLAG_INSTANCES,18742
+reconciliation,-1,ALL_MATCHED,0,TOTAL_UNIQUE_PR_ROWS,2
+reconciliation,-1,ALL_MATCHED,0,QA_INTERSECT_PR_ROWS,0
+reconciliation,-1,ALL_MATCHED,0,TOTAL_STAGE3_REMOVED,17879

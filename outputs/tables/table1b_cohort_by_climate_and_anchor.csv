@@ -1,0 +1,21 @@
+climate_zone,anchor_priority,n_runners,n_city_ref,pct_with_city_cool_ref,mean_dyn_wbgt,mean_excess_fade_pct,mean_excess_fade_city_pct,lrpd25_pct
+Highland Subtropical,P2 (t15),64433,0,0.0,20.53,14.82,,51.59
+Highland Subtropical,P3 (t10),248,0,0.0,21.33,15.54,,50.0
+Humid Continental,P1 (t20),1118709,1118709,100.0,13.79,4.09,4.41,24.32
+Humid Continental,P2 (t15),134,134,100.0,17.65,9.22,9.6,38.81
+Humid Continental,P3 (t10),52,52,100.0,17.04,1.24,,32.69
+Humid Subtropical,P1 (t20),1046248,1046248,100.0,13.03,5.02,3.13,28.57
+Humid Subtropical,P2 (t15),2869,2869,100.0,13.46,6.47,4.96,32.21
+Humid Subtropical,P3 (t10),13391,13391,100.0,20.8,8.62,7.89,42.21
+Mediterranean / Warm,P1 (t20),266650,266650,100.0,14.4,2.87,5.94,16.92
+Mediterranean / Warm,P2 (t15),107327,805,0.8,17.51,6.07,4.93,22.45
+Mediterranean / Warm,P3 (t10),408,43,10.5,16.87,7.97,,25.49
+Nordic / Cool Temperate,P1 (t20),208369,126337,60.6,16.46,2.33,5.21,19.59
+Nordic / Cool Temperate,P2 (t15),112,102,91.1,16.49,4.09,6.88,26.79
+Nordic / Cool Temperate,P3 (t10),4,4,100.0,14.4,-8.51,,0.0
+Temperate Oceanic,P1 (t20),1933719,1927385,99.7,15.08,2.61,5.02,20.42
+Temperate Oceanic,P2 (t15),84864,84785,99.9,15.69,0.86,4.84,20.78
+Temperate Oceanic,P3 (t10),376,375,99.7,13.99,5.32,6.41,60.9
+Tropical / Hot Arid,P1 (t20),21396,12477,58.3,20.22,5.65,11.62,35.03
+Tropical / Hot Arid,P2 (t15),18664,5,0.0,22.86,9.94,,43.2
+Tropical / Hot Arid,P3 (t10),73139,1,0.0,23.2,14.06,,48.83

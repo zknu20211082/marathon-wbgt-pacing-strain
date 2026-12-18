@@ -1,0 +1,23 @@
+cv_scheme,model_and_exposure,runner_fade_r2,runner_fade_mae_pct,runner_lrpd25_auc,runner_lrpd25_pr_auc,runner_lrpd25_brier,brier_skill_pct,edition_fade_r2,edition_lrpd25_r2,edition_lrpd25_r2_excl_halted,edition_lrpd25_mae_pct
+External Leave-City-Out (5-Fold City GroupKFold),Linear / Logistic + No Weather (Covariates Only),-0.0015,9.105,0.5969,0.2945,0.18216,-0.19,-0.1117,-0.2524,-0.2118,8.605
+External Leave-City-Out (5-Fold City GroupKFold),Linear / Logistic + Static Start WBGT,-0.001,9.121,0.5969,0.2981,0.18321,-0.76,0.0372,-0.2658,-0.2412,8.882
+External Leave-City-Out (5-Fold City GroupKFold),Linear / Logistic + Static Daily Max Temp,0.0388,8.869,0.6269,0.3184,0.17796,2.12,0.5751,0.0071,0.0085,7.797
+External Leave-City-Out (5-Fold City GroupKFold),Linear / Logistic + Pre-Race Static Suite (4 feats),0.0348,8.882,0.6343,0.3263,0.17635,3.0,0.5136,0.1468,0.1727,7.252
+External Leave-City-Out (5-Fold City GroupKFold),Linear / Logistic + Dynamic On-Course WBGT (4 feats),0.0329,8.894,0.6264,0.3207,0.17778,2.22,0.4391,0.0753,0.1418,7.333
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + No Weather (Covariates Only),-0.0161,9.125,0.6515,0.3465,0.17344,4.61,-0.2654,0.1491,0.1758,7.077
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + Static Start WBGT,-0.0104,9.042,0.6515,0.3478,0.17398,4.31,-0.0717,0.2077,0.2155,6.73
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + Static Daily Max Temp,0.0415,8.736,0.6784,0.3837,0.16942,6.82,0.5091,0.4237,0.4332,5.373
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + Pre-Race Static Suite (4 feats),0.0251,8.8,0.6733,0.3764,0.16993,6.54,0.3817,0.4389,0.4444,5.609
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + Dynamic On-Course WBGT (4 feats),0.0277,8.782,0.6733,0.3745,0.16994,6.53,0.3771,0.4286,0.4385,5.649
+External Leave-City-Out (5-Fold City GroupKFold),Monotone LightGBM + Full Dynamic Microclimate,0.0444,8.806,0.6681,0.3661,0.17073,6.09,0.5332,0.3777,0.3926,5.911
+Internal Edition-Grouped (5-Fold StratifiedKFold),Linear / Logistic + No Weather (Covariates Only),0.0034,9.045,0.6503,0.3502,0.1733,4.69,0.0247,0.3764,0.4048,6.308
+Internal Edition-Grouped (5-Fold StratifiedKFold),Linear / Logistic + Static Start WBGT,0.0223,8.94,0.6584,0.3584,0.17225,5.26,0.3081,0.458,0.4662,5.887
+Internal Edition-Grouped (5-Fold StratifiedKFold),Linear / Logistic + Static Daily Max Temp,0.04,8.839,0.6711,0.3726,0.17028,6.34,0.5981,0.6225,0.6268,4.791
+Internal Edition-Grouped (5-Fold StratifiedKFold),Linear / Logistic + Pre-Race Static Suite (4 feats),0.035,8.871,0.6707,0.3723,0.17043,6.26,0.5271,0.603,0.6174,4.934
+Internal Edition-Grouped (5-Fold StratifiedKFold),Linear / Logistic + Dynamic On-Course WBGT (4 feats),0.0331,8.873,0.6684,0.37,0.1706,6.17,0.4952,0.5935,0.6438,4.938
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + No Weather (Covariates Only),0.0165,8.967,0.6778,0.3891,0.16851,7.32,0.0529,0.4807,0.5022,5.75
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + Static Start WBGT,0.0366,8.843,0.6914,0.4009,0.16652,8.41,0.3891,0.6465,0.6452,4.543
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + Static Daily Max Temp,0.0537,8.75,0.6967,0.4105,0.16543,9.01,0.6162,0.7382,0.7402,3.913
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + Pre-Race Static Suite (4 feats),0.0461,8.807,0.6967,0.409,0.16549,8.98,0.5535,0.7387,0.7437,3.881
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + Dynamic On-Course WBGT (4 feats),0.0486,8.784,0.6964,0.409,0.16553,8.96,0.5692,0.7432,0.7526,3.889
+Internal Edition-Grouped (5-Fold StratifiedKFold),Monotone LightGBM + Full Dynamic Microclimate,0.0476,8.786,0.6956,0.4092,0.16565,8.89,0.568,0.7403,0.7492,3.937

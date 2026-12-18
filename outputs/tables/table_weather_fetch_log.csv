@@ -1,0 +1,119 @@
+city,year,race_date,requested_station,station_used,fetch_status,n_raw_rows,fetch_utc
+Amsterdam,2012,2012-10-21,EHAM,EHAM,ok_cached,72,cached
+Amsterdam,2018,2018-10-21,EHAM,EHAM,ok_cached,72,cached
+Amsterdam,2025,2025-10-19,EHAM,EHAM,ok_cached,72,cached
+Athens,2013,2013-11-10,LGAV,LGAV,ok_cached,72,cached
+Athens,2017,2017-11-12,LGAV,LGAV,ok_cached,72,cached
+Athens,2022,2022-11-13,LGAV,LGAV,ok_cached,72,cached
+Auckland,2016,2016-10-30,NZAA,NZAA,ok_cached,72,cached
+Auckland,2018,2018-10-28,NZAA,NZAA,ok_cached,72,cached
+Auckland,2019,2019-10-20,NZAA,NZAA,ok_cached,72,cached
+Austin,2017,2017-02-19,AUS,AUS,ok_cached,72,cached
+Austin,2018,2018-02-18,AUS,AUS,ok_cached,72,cached
+Austin,2019,2019-02-17,AUS,AUS,ok_cached,72,cached
+Barcelona,2025,2025-03-16,LEBL,LEBL,ok_cached,72,cached
+Barcelona,2026,2026-03-15,LEBL,LEBL,ok_cached,72,cached
+Berlin,2005,2005-09-25,EDDB,EDDB,ok_cached,72,cached
+Berlin,2006,2006-09-24,EDDB,EDDB,ok_cached,72,cached
+Berlin,2009,2009-09-20,EDDB,EDDB,ok_cached,72,cached
+Berlin,2015,2015-09-27,EDDB,EDDB,ok_cached,72,cached
+Berlin,2021,2021-09-26,EDDB,EDDB,ok_cached,72,cached
+Berlin,2025,2025-09-21,EDDB,EDDB,ok_cached,72,cached
+Berlin,2026,2026-09-27,EDDB,EDDB,ok_cached,72,cached
+Boston,2013,2013-04-15,BOS,BOS,ok_cached,72,cached
+Boston,2021,2021-10-11,BOS,BOS,ok_cached,72,cached
+Boston,2026,2026-04-20,BOS,BOS,ok_cached,72,cached
+Chicago,2005,2005-10-09,ORD,ORD,ok_cached,72,cached
+Chicago,2007,2007-10-07,ORD,ORD,ok_cached,72,cached
+Chicago,2008,2008-10-12,ORD,ORD,ok_cached,72,cached
+Chicago,2010,2010-10-10,ORD,ORD,ok_cached,72,cached
+Chicago,2011,2011-10-09,ORD,ORD,ok_cached,72,cached
+Chicago,2015,2015-10-11,ORD,ORD,ok_cached,72,cached
+Chicago,2026,2026-10-11,ORD,ORD,ok_cached,72,cached
+Cologne,2016,2016-10-02,EDDK,EDDK,ok_cached,72,cached
+Cologne,2019,2019-10-13,EDDK,EDDK,ok_cached,72,cached
+Cologne,2022,2022-10-02,EDDK,EDDK,ok_cached,72,cached
+Cologne,2023,2023-10-01,EDDK,EDDK,ok_cached,72,cached
+Cologne,2026,2026-10-04,EDDK,EDDK,ok_cached,72,cached
+Copenhagen,2014,2014-05-18,EKCH,EKCH,ok_cached,70,cached
+Copenhagen,2019,2019-05-19,EKCH,EKCH,ok_cached,70,cached
+Copenhagen,2026,2026-05-28,EKCH,EKCH,ok_cached,72,cached
+Dubai,2016,2016-01-22,OMDB,OMDB,ok_cached,72,cached
+Dubai,2019,2019-01-25,OMDB,OMDB,ok_cached,72,cached
+Dubai,2023,2023-02-12,OMDB,OMDB,ok_cached,72,cached
+Dubai,2024,2024-01-07,OMDB,OMDB,ok_cached,72,cached
+Dubai,2025,2025-01-12,OMDB,OMDB,ok_cached,72,cached
+Eindhoven,2009,2009-10-11,EHEH,EHEH,ok_cached,8,cached
+Eindhoven,2016,2016-10-09,EHEH,EHEH,ok_cached,69,cached
+Eindhoven,2019,2019-10-13,EHEH,EHEH,ok_cached,72,cached
+Eindhoven,2025,2025-10-12,EHEH,EHEH,ok_cached,72,cached
+Frankfurt,2018,2018-10-28,EDDF,EDDF,ok_cached,72,cached
+Frankfurt,2023,2023-10-29,EDDF,EDDF,ok_cached,72,cached
+Frankfurt,2025,2025-10-26,EDDF,EDDF,ok_cached,72,cached
+Gold Coast,2016,2016-07-03,YBCG,YBCG,ok_cached,72,cached
+Gold Coast,2018,2018-07-01,YBCG,YBCG,ok_cached,72,cached
+Gold Coast,2019,2019-07-07,YBCG,YBCG,ok_cached,71,cached
+Gold Coast,2022,2022-07-03,YBCG,YBCG,ok_cached,72,cached
+Gold Coast,2024,2024-07-07,YBCG,YBCG,ok_cached,72,cached
+Hamburg,2013,2013-04-21,EDDH,EDDH,ok_cached,71,cached
+Hamburg,2018,2018-04-29,EDDH,EDDH,ok_cached,72,cached
+Hamburg,2025,2025-04-27,EDDH,EDDH,ok_cached,72,cached
+Helsinki,2015,2015-08-15,EFHK,EFHK,ok_cached,72,cached
+Helsinki,2016,2016-08-13,EFHK,EFHK,ok_cached,72,cached
+Helsinki,2017,2017-08-12,EFHK,EFHK,ok_cached,72,cached
+Honolulu,2016,2016-12-11,HNL,PHNL,ok_cached,72,cached
+Honolulu,2023,2023-12-10,HNL,PHNL,ok_cached,72,cached
+Honolulu,2024,2024-12-08,HNL,PHNL,ok_cached,72,cached
+Honolulu,2025,2025-12-14,HNL,PHNL,ok_cached,72,cached
+London,2019,2019-04-28,EGLL,EGLL,ok_cached,72,cached
+London,2023,2023-04-23,EGLL,EGLL,ok_cached,72,cached
+London,2025,2025-04-27,EGLL,EGLL,ok_cached,72,cached
+London,2026,2026-04-26,EGLL,EGLL,ok_cached,72,cached
+Madrid,2013,2013-04-28,LEMD,LEMD,ok_cached,71,cached
+Madrid,2017,2017-04-23,LEMD,LEMD,ok_cached,72,cached
+Madrid,2018,2018-04-22,LEMD,LEMD,ok_cached,69,cached
+Madrid,2019,2019-04-27,LEMD,LEMD,ok_cached,72,cached
+Madrid,2026,2026-04-26,LEMD,LEMD,ok_cached,72,cached
+Mexico City,2024,2024-08-25,MMMX,MMMX,ok_cached,72,cached
+Mexico City,2025,2025-08-31,MMMX,MMMX,ok_cached,72,cached
+Mexico City,2026,2026-08-30,MMMX,MMMX,ok_cached,72,cached
+New York,2008,2008-11-02,JFK,JFK,ok_cached,72,cached
+New York,2017,2017-11-05,JFK,JFK,ok_cached,72,cached
+New York,2022,2022-11-06,JFK,JFK,ok_cached,72,cached
+New York,2025,2025-11-02,JFK,JFK,ok_cached,72,cached
+Oslo,2016,2016-09-17,ENGM,ENGM,ok_cached,71,cached
+Oslo,2023,2023-09-16,ENGM,ENGM,ok_cached,72,cached
+Oslo,2026,2026-09-12,ENGM,ENGM,ok_cached,72,cached
+Paris,2014,2014-04-06,LFPG,LFPG,ok_cached,72,cached
+Paris,2017,2017-04-09,LFPG,LFPG,ok_cached,72,cached
+Paris,2024,2024-04-07,LFPG,LFPG,ok_cached,72,cached
+Prague,2016,2016-05-08,LKPR,LKPR,ok_cached,72,cached
+Prague,2022,2022-05-08,LKPR,LKPR,ok_cached,72,cached
+Prague,2026,2026-05-03,LKPR,LKPR,ok_cached,72,cached
+Rotterdam,2012,2012-04-15,EHRD,EHRD,ok_cached,72,cached
+Rotterdam,2018,2018-04-08,EHRD,EHRD,ok_cached,72,cached
+Rotterdam,2024,2024-04-14,EHRD,EHRD,ok_cached,72,cached
+Singapore,2025,2025-12-07,WSSS,WSSS,ok_cached,72,cached
+Stockholm,2011,2011-06-04,ESSA,ESSA,ok_cached,72,cached
+Stockholm,2024,2024-06-01,ESSA,ESSA,ok_cached,72,cached
+Stockholm,2025,2025-05-31,ESSA,ESSA,ok_cached,71,cached
+Sydney,2017,2017-09-17,YSSY,YSSY,ok_cached,70,cached
+Sydney,2018,2018-09-16,YSSY,YSSY,ok_cached,72,cached
+Sydney,2019,2019-09-15,YSSY,YSSY,ok_cached,72,cached
+Valencia,2022,2022-12-04,LEVC,LEVC,ok_cached,72,cached
+Valencia,2024,2024-12-01,LEVC,LEVC,ok_cached,72,cached
+Valencia,2025,2025-12-07,LEVC,LEVC,ok_cached,72,cached
+Vienna,2022,2022-04-24,LOWW,LOWW,ok_cached,72,cached
+Vienna,2023,2023-04-23,LOWW,LOWW,ok_cached,72,cached
+Vienna,2024,2024-04-21,LOWW,LOWW,ok_cached,72,cached
+Warsaw,2020,2020-09-27,EPWA,EPWA,ok_cached,71,cached
+Warsaw,2021,2021-09-26,EPWA,EPWA,ok_cached,72,cached
+Warsaw,2026,2026-09-27,EPWA,EPWA,ok_cached,72,cached
+Washington,2008,2008-10-26,DCA,DCA,ok_cached,72,cached
+Washington,2014,2014-10-26,DCA,DCA,ok_cached,72,cached
+Washington,2016,2016-10-30,DCA,DCA,ok_cached,72,cached
+Washington,2017,2017-10-22,DCA,DCA,ok_cached,72,cached
+Washington,2023,2023-10-29,DCA,DCA,ok_cached,72,cached
+Stockholm (ESSB Bromma Sens.),2011,2011-06-04,ESSB,ESSB,ok_cached,72,cached
+Stockholm (ESSB Bromma Sens.),2024,2024-06-01,ESSB,ESSB,ok_cached,72,cached
+Stockholm (ESSB Bromma Sens.),2025,2025-05-31,ESSB,ESSB,ok_cached,72,cached

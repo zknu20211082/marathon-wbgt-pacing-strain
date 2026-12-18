@@ -1,0 +1,6 @@
+check,n,metric,estimate,ci_low,ci_high,p_value
+S12a: Pace-Adjusted City-FE Logistic OR (+1°C Dyn Mean),200000,City-FE OR per +1°C [t(df=31)],1.0826,1.0669,1.0986,0.0
+"S12b: Total-Effect City-FE Logistic OR (No pace_1st mediator, +1°C Dyn Mean)",200000,City-FE OR per +1°C [t(df=31)],1.0916,1.074,1.1095,0.0
+"S12c: Total-Effect City-FE Logistic OR (Pace-Indep 4h Ref Exposure, +1°C)",200000,City-FE OR per +1°C [t(df=31)],1.0781,1.0604,1.0962,0.0
+S13a: Strict-DNF Editions LRPD25 Only (exact perm),5,Spearman rho (exact_120),0.8,,,0.1333
+S13b: Strict-DNF Editions Composite LRPD25+DNF (near-identical to S13a due to small DNF share; exact perm),5,Spearman rho (exact_120),0.8,,,0.1333

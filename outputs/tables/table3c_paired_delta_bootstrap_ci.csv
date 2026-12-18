@@ -1,0 +1,19 @@
+n_cities,n_editions,delta_r2,delta_r2_ci_lo,delta_r2_ci_hi,delta_mae,delta_mae_ci_lo,delta_mae_ci_hi,p_two_sided_r2,cv_scheme,regime,comparison,p_holm_lco_all6,p_holm_regime6,p_holm_dyn_vs_prerace4
+32,263,0.2794,0.1423,0.4071,-1.429,-2.003,-0.816,0.002,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Dynamic LGB vs No-Weather LGB,0.012,,
+32,263,0.2209,0.039,0.4076,-1.081,-2.009,-0.144,0.014,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Dynamic LGB vs Static Start WBGT LGB,0.07,,
+32,263,0.0049,-0.0747,0.1028,0.276,-0.153,0.643,0.942,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Dynamic LGB vs Static Daily Max Temp LGB,0.942,,
+32,263,-0.0104,-0.0425,0.0169,0.039,-0.134,0.221,0.43,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Dynamic LGB vs Pre-Race Static Suite (4 feats) LGB,0.86,,1.0
+32,263,0.2312,0.0536,0.4247,-1.12,-2.032,-0.186,0.014,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Pre-Race Static Suite vs Static Start WBGT LGB,0.07,,
+32,263,0.3533,-0.0193,0.8618,-1.684,-3.323,-0.141,0.076,External Leave-City-Out (5-Fold City GroupKFold),All Editions (n=263),Dynamic LGB vs Dynamic Linear/Logistic,0.228,,
+32,263,0.2625,0.1347,0.4067,-1.861,-2.421,-1.227,0.002,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Dynamic LGB vs No-Weather LGB,,,
+32,263,0.0967,0.0502,0.1602,-0.653,-0.946,-0.353,0.002,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Dynamic LGB vs Static Start WBGT LGB,,,
+32,263,0.005,-0.0402,0.0608,-0.024,-0.463,0.369,0.806,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Dynamic LGB vs Static Daily Max Temp LGB,,,
+32,263,0.0045,-0.0103,0.0204,0.009,-0.116,0.137,0.542,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Dynamic LGB vs Pre-Race Static Suite (4 feats) LGB,,,
+32,263,0.0922,0.0468,0.1501,-0.662,-0.95,-0.364,0.002,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Pre-Race Static Suite vs Static Start WBGT LGB,,,
+32,263,0.1497,0.058,0.2507,-1.048,-1.612,-0.506,0.006,Internal Edition-Grouped (5-Fold StratifiedKFold),All Editions (n=263),Dynamic LGB vs Dynamic Linear/Logistic,,,
+31,111,0.0466,-0.0972,0.2836,0.248,-0.663,0.975,0.558,External Leave-City-Out (5-Fold City GroupKFold),Warm Day (Day Max WBGT ≥18°C),Dynamic LGB vs Static Daily Max Temp LGB,,1.0,
+31,111,-0.0145,-0.0849,0.0408,-0.006,-0.323,0.278,0.568,External Leave-City-Out (5-Fold City GroupKFold),Warm Day (Day Max WBGT ≥18°C),Dynamic LGB vs Pre-Race Static Suite (4 feats) LGB,,1.0,1.0
+20,70,0.0253,-0.152,0.3386,0.479,-0.603,1.315,0.876,External Leave-City-Out (5-Fold City GroupKFold),High Diurnal Temp Swing (MaxT-StartT ≥8°C),Dynamic LGB vs Static Daily Max Temp LGB,,1.0,
+20,70,-0.0005,-0.0513,0.0627,-0.078,-0.517,0.252,0.974,External Leave-City-Out (5-Fold City GroupKFold),High Diurnal Temp Swing (MaxT-StartT ≥8°C),Dynamic LGB vs Pre-Race Static Suite (4 feats) LGB,,1.0,1.0
+16,48,0.0831,-0.145,0.6695,0.046,-1.796,1.107,0.596,External Leave-City-Out (5-Fold City GroupKFold),Warm Day + High Swing (MaxWBGT ≥18°C & ΔT ≥8°C),Dynamic LGB vs Static Daily Max Temp LGB,,1.0,
+16,48,-0.0164,-0.0855,0.0744,0.076,-0.493,0.436,0.616,External Leave-City-Out (5-Fold City GroupKFold),Warm Day + High Swing (MaxWBGT ≥18°C & ΔT ≥8°C),Dynamic LGB vs Pre-Race Static Suite (4 feats) LGB,,1.0,1.0

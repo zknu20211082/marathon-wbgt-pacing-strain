@@ -1,0 +1,30 @@
+variable,validation_scope,unit,n_pairs,n_editions,n_cities,mean_era5,mean_obs,bias_era5_minus_obs,bias_ci_lo,bias_ci_hi,rel_bias_pct,mae,rmse,pearson_r,r_ci_lo,r_ci_hi,ols_slope_era_on_obs,r_within_ed_anomaly
+"Air Temperature (2m, Course-ERA5 vs METAR)",Pure independent METAR,°C,913,115,32,17.055,17.067,-0.012,-0.228,0.215,-0.1,1.018,1.386,0.9637,0.948,0.9758,0.951,0.9384
+"Air Temperature (2m, Airport-ERA5 vs METAR)",Pure reanalysis (airport coords),°C,913,115,32,17.145,17.067,0.078,-0.078,0.233,0.5,0.863,1.148,0.9764,0.9663,0.9834,1.001,0.9497
+Dew Point (2m),Pure independent METAR,°C,913,115,32,9.797,9.408,0.389,0.074,0.75,4.1,1.206,1.648,0.9622,0.9446,0.9754,0.961,0.6432
+Relative Humidity,Pure independent METAR,%,913,115,32,65.413,63.722,1.691,0.249,3.201,2.7,6.373,8.288,0.9087,0.886,0.9278,0.898,0.8833
+"Wind Speed (10m, Course-ERA5 vs METAR)",Pure independent METAR,m/s,913,115,32,3.247,3.954,-0.707,-1.049,-0.387,-17.9,1.272,1.659,0.7462,0.6565,0.8158,0.576,0.4839
+"Wind Speed (10m, Airport-ERA5 vs METAR)",Pure reanalysis (airport coords),m/s,913,115,32,3.206,3.954,-0.748,-1.009,-0.515,-18.9,1.23,1.575,0.7882,0.7243,0.8378,0.611,0.5101
+Psychrometric Wet-Bulb (Stull Tw),Pure independent METAR (zero radiation),°C,913,115,32,12.85,12.661,0.189,0.024,0.388,1.5,0.697,0.95,0.9788,0.9637,0.987,0.974,0.9001
+Shortwave Radiation (ERA5 GHI vs METAR-Cloud Solar),Solar-path decomposition (day+night),W/m^2,886,111,32,373.517,414.096,-40.579,-63.71,-14.266,-9.8,90.609,136.718,0.8641,0.8112,0.907,0.836,0.8961
+Liljegren WBGT (ERA5 direct_rad vs Eq.14 f_dir),Solar f_dir decomposition (same ERA5 GHI),°C,913,115,32,16.922,16.948,-0.026,-0.045,-0.007,-0.2,0.094,0.142,0.9996,0.9995,0.9997,0.99,0.9994
+PRIMARY Liljegren WBGT (100% Indep METAR-Cloud Solar),100% radiation-independent METAR (Primary),°C,886,111,32,16.835,16.779,0.056,-0.183,0.302,0.3,1.254,1.845,0.9304,0.9002,0.9524,0.918,0.857
+PRIMARY Liljegren WBGT (Airport-ERA5 vs 100% Indep METAR),100% indep + airport coords (Primary),°C,886,111,32,16.934,16.779,0.155,-0.049,0.375,0.9,1.187,1.719,0.9427,0.9217,0.9592,0.969,0.8714
+PRIMARY Liljegren WBGT (Partial: Station T/RH/Wind + ERA5 Solar),"Partial validation (shared solar, Primary)",°C,913,115,32,16.922,16.567,0.355,0.117,0.597,2.1,1.097,1.617,0.9487,0.9288,0.9645,0.942,0.9011
+PRIMARY Liljegren WBGT (Airport-ERA5 Partial),"Partial validation (airport coords, Primary)",°C,913,115,32,17.016,16.567,0.449,0.283,0.642,2.7,0.994,1.488,0.9605,0.9439,0.973,0.991,0.9107
+"KNMI Sensitivity WBGT (100% Indep METAR-Cloud, u2>=0.50)",100% radiation-independent (KNMI sens.),°C,886,111,32,16.806,16.686,0.12,-0.116,0.371,0.7,1.137,1.565,0.9486,0.924,0.9658,0.955,0.9083
+"KNMI Sensitivity WBGT (Partial, u2>=0.50)",Partial validation (KNMI sens.),°C,913,115,32,16.891,16.484,0.407,0.212,0.63,2.5,0.985,1.356,0.9646,0.9485,0.9759,0.972,0.943
+"Intraday Warming dTa (Start -> +3-4h, Course-ERA5)","Within-race intraday delta (dt in {3,4}h)",°C,114,114,32,4.734,4.522,0.213,-0.295,0.75,4.7,1.376,1.835,0.8452,0.7714,0.9061,0.873,
+"Intraday Warming dTa (Start -> +3-4h, Airport-ERA5)",Within-race intraday delta (airport coords),°C,114,114,32,4.896,4.522,0.374,-0.107,0.845,8.3,1.256,1.719,0.8715,0.7747,0.9292,0.914,
+"Intraday Warming dTw (Start -> +3-4h, Stull Tw)","Within-race intraday delta (dt in {3,4}h)",°C,114,114,32,2.246,2.111,0.135,-0.108,0.398,6.4,0.791,1.032,0.8336,0.7574,0.8975,0.845,
+"PRIMARY Intraday dWBGT (Start -> +3-4h, 100% Indep METAR)",Within-race intraday delta (Primary indep),°C,111,111,32,4.957,4.753,0.204,-0.409,0.835,4.3,1.703,2.598,0.7703,0.6361,0.8642,0.678,
+"PRIMARY Intraday dWBGT (Start -> +3-4h, 100% Indep Calm-Imputed)","Within-race intraday delta (Primary indep, calm-imputed)",°C,111,111,32,4.957,4.658,0.299,-0.248,0.882,6.4,1.586,2.331,0.7958,0.6726,0.882,0.759,
+"PRIMARY Intraday dWBGT (Start -> +3-4h, Partial)",Within-race intraday delta (Primary partial),°C,114,114,32,5.054,4.843,0.212,-0.291,0.737,4.4,1.388,2.077,0.8366,0.7411,0.9105,0.809,
+"PRIMARY Intraday dWBGT (Start -> +3-4h, Partial Calm-Imputed)","Within-race intraday delta (Primary partial, calm-imputed)",°C,114,114,32,5.054,4.751,0.304,-0.14,0.8,6.4,1.3,1.857,0.8621,0.7785,0.9223,0.897,
+"PRIMARY Intraday dWBGT (Airport-ERA5, Partial)",Within-race intraday delta (airport coords),°C,114,114,32,5.172,4.843,0.33,-0.033,0.702,6.8,1.274,1.87,0.8732,0.7945,0.9213,0.866,
+"KNMI Sensitivity Intraday dWBGT (Start -> +3-4h, 100% Indep)",Within-race intraday delta (KNMI indep),°C,111,111,32,4.967,4.639,0.328,-0.132,0.842,7.1,1.46,2.022,0.8386,0.7518,0.8995,0.827,
+"KNMI Sensitivity Intraday dWBGT (Start -> +3-4h, Partial)",Within-race intraday delta (KNMI partial),°C,114,114,32,5.053,4.726,0.327,-0.054,0.759,6.9,1.17,1.586,0.8971,0.8447,0.9363,0.951,
+Stockholm Urban Airport Sensitivity (ESSB Bromma vs Course-ERA5 WBGT Partial),Single-city sensitivity (ESSB 10.6 km vs ESSA 32.1 km; haversine),°C,24,3,1,18.893,18.727,0.166,,,0.9,0.49,0.691,0.9832,,,0.883,
+Stockholm Urban Airport Sensitivity (ESSB Bromma vs Course-ERA5 Ta),Single-city sensitivity (ESSB 10.6 km vs ESSA 32.1 km; haversine),°C,24,3,1,20.567,22.042,-1.475,,,-6.7,1.633,2.093,0.9645,,,0.657,
+Stockholm Urban Airport Sensitivity (ESSB Bromma vs Course-ERA5 Dew Point),Single-city sensitivity (ESSB 10.6 km vs ESSA 32.1 km; haversine),°C,24,3,1,8.358,6.792,1.567,,,23.1,1.792,2.103,0.9764,,,1.202,
+Stockholm Urban Airport Sensitivity (ESSB Bromma vs Course-ERA5 Wind 10m),Single-city sensitivity (ESSB 10.6 km vs ESSA 32.1 km; haversine),m/s,24,3,1,3.76,5.359,-1.599,,,-29.8,1.599,1.84,0.6028,,,0.457,

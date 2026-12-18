@@ -1,0 +1,161 @@
+gcm,city,city_lat,city_lon,mask_source,mask_loaded,grid_lat,grid_lon,grid_dist_km,land_metric_val,is_ocean_island_exception
+ACCESS-CM2,Amsterdam,52.345,4.858,fx/sftlf (%),True,51.875,4.688,53.5,50.41,False
+ACCESS-CM2,Athens,38.06,23.852,fx/sftlf (%),True,38.125,23.438,37.0,62.83,False
+ACCESS-CM2,Auckland,-36.839,174.779,fx/sftlf (%),True,-36.875,175.312,47.7,41.94,False
+ACCESS-CM2,Austin,30.268,-97.743,fx/sftlf (%),True,30.625,-98.438,77.5,100.0,False
+ACCESS-CM2,Barcelona,41.39,2.175,fx/sftlf (%),True,41.875,0.938,116.2,84.04,False
+ACCESS-CM2,Berlin,52.516,13.366,fx/sftlf (%),True,53.125,14.062,82.3,99.61,False
+ACCESS-CM2,Boston,42.29,-71.298,fx/sftlf (%),True,41.875,-72.188,86.7,68.09,False
+ACCESS-CM2,Chicago,41.875,-87.621,fx/sftlf (%),True,41.875,-87.188,35.9,100.0,False
+ACCESS-CM2,Cologne,50.941,6.964,fx/sftlf (%),True,50.625,6.562,45.1,100.0,False
+ACCESS-CM2,Copenhagen,55.703,12.569,fx/sftlf (%),True,54.375,12.188,149.7,49.83,False
+ACCESS-CM2,Dubai,25.13,55.192,fx/sftlf (%),True,24.375,55.312,84.8,67.47,False
+ACCESS-CM2,Eindhoven,51.445,5.48,fx/sftlf (%),True,51.875,4.688,72.6,50.41,False
+ACCESS-CM2,Frankfurt,50.112,8.653,fx/sftlf (%),True,50.625,8.438,59.0,100.0,False
+ACCESS-CM2,Gold Coast,-27.965,153.417,fx/sftlf (%),True,-28.125,152.812,61.9,83.84,False
+ACCESS-CM2,Hamburg,53.561,9.976,fx/sftlf (%),True,53.125,10.312,53.4,100.0,False
+ACCESS-CM2,Helsinki,60.155,24.952,fx/sftlf (%),True,60.625,25.312,55.9,100.0,False
+ACCESS-CM2,Honolulu,21.28,-157.836,fx/sftlf (%),True,21.875,-158.438,90.8,0.0,True
+ACCESS-CM2,London,51.488,-0.064,fx/sftlf (%),True,51.875,-0.938,74.1,100.0,False
+ACCESS-CM2,Madrid,40.431,-3.691,fx/sftlf (%),True,40.625,-2.812,77.4,100.0,False
+ACCESS-CM2,Mexico City,19.382,-99.163,fx/sftlf (%),True,19.375,-98.438,76.1,100.0,False
+ACCESS-CM2,New York,40.687,-74.018,fx/sftlf (%),True,40.625,-74.062,7.9,71.97,False
+ACCESS-CM2,Oslo,59.912,10.733,fx/sftlf (%),True,59.375,10.312,64.2,70.19,False
+ACCESS-CM2,Paris,48.871,2.294,fx/sftlf (%),True,49.375,2.812,67.6,100.0,False
+ACCESS-CM2,Prague,50.088,14.421,fx/sftlf (%),True,50.625,14.062,64.9,100.0,False
+ACCESS-CM2,Rotterdam,51.918,4.48,fx/sftlf (%),True,51.875,4.688,15.0,50.41,False
+ACCESS-CM2,Singapore,1.29,103.858,fx/sftlf (%),True,1.875,104.062,68.9,43.56,False
+ACCESS-CM2,Stockholm,59.346,18.081,fx/sftlf (%),True,59.375,17.812,15.6,50.92,False
+ACCESS-CM2,Sydney,-33.846,151.211,fx/sftlf (%),True,-34.375,150.938,64.0,52.71,False
+ACCESS-CM2,Valencia,39.458,-0.354,fx/sftlf (%),True,39.375,-0.938,50.9,100.0,False
+ACCESS-CM2,Vienna,48.221,16.388,fx/sftlf (%),True,48.125,15.938,35.1,100.0,False
+ACCESS-CM2,Warsaw,52.235,21.007,fx/sftlf (%),True,51.875,21.562,55.2,100.0,False
+ACCESS-CM2,Washington,38.886,-77.065,fx/sftlf (%),True,39.375,-77.812,84.3,100.0,False
+GFDL-ESM4,Amsterdam,52.345,4.858,fx/orog (m),True,52.5,4.375,37.0,0.14,False
+GFDL-ESM4,Athens,38.06,23.852,fx/orog (m),True,38.5,24.375,67.0,65.1,False
+GFDL-ESM4,Auckland,-36.839,174.779,fx/orog (m),True,-36.5,174.375,52.1,22.52,False
+GFDL-ESM4,Austin,30.268,-97.743,fx/orog (m),True,30.5,-98.125,44.8,321.45,False
+GFDL-ESM4,Barcelona,41.39,2.175,fx/orog (m),True,41.5,1.875,27.9,367.85,False
+GFDL-ESM4,Berlin,52.516,13.366,fx/orog (m),True,52.5,13.125,16.4,56.6,False
+GFDL-ESM4,Boston,42.29,-71.298,fx/orog (m),True,42.5,-71.875,52.8,179.08,False
+GFDL-ESM4,Chicago,41.875,-87.621,fx/orog (m),True,41.5,-88.125,59.1,212.81,False
+GFDL-ESM4,Cologne,50.941,6.964,fx/orog (m),True,50.5,6.875,49.4,286.97,False
+GFDL-ESM4,Copenhagen,55.703,12.569,fx/orog (m),True,55.5,13.125,41.6,30.31,False
+GFDL-ESM4,Dubai,25.13,55.192,fx/orog (m),True,25.5,55.625,59.9,71.6,False
+GFDL-ESM4,Eindhoven,51.445,5.48,fx/orog (m),True,51.5,5.625,11.8,51.32,False
+GFDL-ESM4,Frankfurt,50.112,8.653,fx/orog (m),True,50.5,8.125,57.1,297.03,False
+GFDL-ESM4,Gold Coast,-27.965,153.417,fx/orog (m),True,-27.5,153.125,59.1,116.22,False
+GFDL-ESM4,Hamburg,53.561,9.976,fx/orog (m),True,53.5,9.375,40.3,22.0,False
+GFDL-ESM4,Helsinki,60.155,24.952,fx/orog (m),True,60.5,24.375,49.8,61.56,False
+GFDL-ESM4,Honolulu,21.28,-157.836,fx/orog (m),True,21.5,-158.125,38.6,19.81,False
+GFDL-ESM4,London,51.488,-0.064,fx/orog (m),True,51.5,-0.625,38.9,77.65,False
+GFDL-ESM4,Madrid,40.431,-3.691,fx/orog (m),True,40.5,-3.125,48.5,944.49,False
+GFDL-ESM4,Mexico City,19.382,-99.163,fx/orog (m),True,19.5,-99.375,25.9,2219.76,False
+GFDL-ESM4,New York,40.687,-74.018,fx/orog (m),True,40.5,-74.375,36.6,96.79,False
+GFDL-ESM4,Oslo,59.912,10.733,fx/orog (m),True,59.5,10.625,46.2,169.55,False
+GFDL-ESM4,Paris,48.871,2.294,fx/orog (m),True,48.5,1.875,51.5,131.46,False
+GFDL-ESM4,Prague,50.088,14.421,fx/orog (m),True,50.5,14.375,46.0,370.4,False
+GFDL-ESM4,Rotterdam,51.918,4.48,fx/orog (m),True,51.5,4.375,47.0,20.3,False
+GFDL-ESM4,Singapore,1.29,103.858,fx/orog (m),True,1.5,104.375,62.0,9.92,False
+GFDL-ESM4,Stockholm,59.346,18.081,fx/orog (m),True,59.5,18.125,17.4,22.71,False
+GFDL-ESM4,Sydney,-33.846,151.211,fx/orog (m),True,-33.5,150.625,66.5,412.35,False
+GFDL-ESM4,Valencia,39.458,-0.354,fx/orog (m),True,39.5,-0.625,23.7,486.26,False
+GFDL-ESM4,Vienna,48.221,16.388,fx/orog (m),True,48.5,16.875,47.5,300.43,False
+GFDL-ESM4,Warsaw,52.235,21.007,fx/orog (m),True,52.5,20.625,39.3,122.09,False
+GFDL-ESM4,Washington,38.886,-77.065,fx/orog (m),True,38.5,-76.875,46.0,52.84,False
+MPI-ESM1-2-LR,Amsterdam,52.345,4.858,fx/sftlf (%),True,51.294,5.625,128.1,100.0,False
+MPI-ESM1-2-LR,Athens,38.06,23.852,fx/sftlf (%),True,38.238,22.5,119.8,100.0,False
+MPI-ESM1-2-LR,Auckland,-36.839,174.779,fx/sftlf (%),True,-38.238,176.25,202.5,100.0,False
+MPI-ESM1-2-LR,Austin,30.268,-97.743,fx/sftlf (%),True,30.777,-97.5,61.2,100.0,False
+MPI-ESM1-2-LR,Barcelona,41.39,2.175,fx/sftlf (%),True,41.968,1.875,69.0,100.0,False
+MPI-ESM1-2-LR,Berlin,52.516,13.366,fx/sftlf (%),True,53.16,13.125,73.4,100.0,False
+MPI-ESM1-2-LR,Boston,42.29,-71.298,fx/sftlf (%),True,41.968,-71.25,36.0,100.0,False
+MPI-ESM1-2-LR,Chicago,41.875,-87.621,fx/sftlf (%),True,41.968,-88.125,43.0,100.0,False
+MPI-ESM1-2-LR,Cologne,50.941,6.964,fx/sftlf (%),True,51.294,7.5,54.3,100.0,False
+MPI-ESM1-2-LR,Copenhagen,55.703,12.569,fx/sftlf (%),True,55.025,11.25,112.4,100.0,False
+MPI-ESM1-2-LR,Dubai,25.13,55.192,fx/sftlf (%),True,23.316,54.375,218.1,100.0,False
+MPI-ESM1-2-LR,Eindhoven,51.445,5.48,fx/sftlf (%),True,51.294,5.625,19.6,100.0,False
+MPI-ESM1-2-LR,Frankfurt,50.112,8.653,fx/sftlf (%),True,49.429,9.375,92.0,100.0,False
+MPI-ESM1-2-LR,Gold Coast,-27.965,153.417,fx/sftlf (%),True,-27.046,151.875,183.2,100.0,False
+MPI-ESM1-2-LR,Hamburg,53.561,9.976,fx/sftlf (%),True,53.16,9.375,59.8,100.0,False
+MPI-ESM1-2-LR,Helsinki,60.155,24.952,fx/sftlf (%),True,60.62,24.375,60.7,100.0,False
+MPI-ESM1-2-LR,Honolulu,21.28,-157.836,fx/sftlf (%),True,21.45,-157.5,39.6,0.0,True
+MPI-ESM1-2-LR,London,51.488,-0.064,fx/sftlf (%),True,51.294,0.0,22.0,100.0,False
+MPI-ESM1-2-LR,Madrid,40.431,-3.691,fx/sftlf (%),True,40.103,-3.75,36.8,100.0,False
+MPI-ESM1-2-LR,Mexico City,19.382,-99.163,fx/sftlf (%),True,19.585,-99.375,31.7,100.0,False
+MPI-ESM1-2-LR,New York,40.687,-74.018,fx/sftlf (%),True,40.103,-75.0,105.5,100.0,False
+MPI-ESM1-2-LR,Oslo,59.912,10.733,fx/sftlf (%),True,60.62,11.25,83.8,100.0,False
+MPI-ESM1-2-LR,Paris,48.871,2.294,fx/sftlf (%),True,49.429,1.875,69.2,100.0,False
+MPI-ESM1-2-LR,Prague,50.088,14.421,fx/sftlf (%),True,49.429,15.0,84.2,100.0,False
+MPI-ESM1-2-LR,Rotterdam,51.918,4.48,fx/sftlf (%),True,51.294,5.625,105.1,100.0,False
+MPI-ESM1-2-LR,Singapore,1.29,103.858,fx/sftlf (%),True,0.933,103.125,90.7,100.0,False
+MPI-ESM1-2-LR,Stockholm,59.346,18.081,fx/sftlf (%),True,58.755,16.875,95.2,100.0,False
+MPI-ESM1-2-LR,Sydney,-33.846,151.211,fx/sftlf (%),True,-34.507,150.0,133.5,100.0,False
+MPI-ESM1-2-LR,Valencia,39.458,-0.354,fx/sftlf (%),True,40.103,0.0,77.9,100.0,False
+MPI-ESM1-2-LR,Vienna,48.221,16.388,fx/sftlf (%),True,47.564,16.875,81.6,100.0,False
+MPI-ESM1-2-LR,Warsaw,52.235,21.007,fx/sftlf (%),True,53.16,20.625,106.0,100.0,False
+MPI-ESM1-2-LR,Washington,38.886,-77.065,fx/sftlf (%),True,38.238,-76.875,74.0,100.0,False
+MRI-ESM2-0,Amsterdam,52.345,4.858,fx/sftlf (%),True,52.149,4.5,32.6,77.34,False
+MRI-ESM2-0,Athens,38.06,23.852,fx/sftlf (%),True,38.691,23.625,73.0,64.93,False
+MRI-ESM2-0,Auckland,-36.839,174.779,fx/sftlf (%),True,-36.448,174.375,56.4,82.18,False
+MRI-ESM2-0,Austin,30.268,-97.743,fx/sftlf (%),True,29.719,-97.875,62.3,100.0,False
+MRI-ESM2-0,Barcelona,41.39,2.175,fx/sftlf (%),True,42.056,2.25,74.3,100.0,False
+MRI-ESM2-0,Berlin,52.516,13.366,fx/sftlf (%),True,52.149,13.5,41.7,100.0,False
+MRI-ESM2-0,Boston,42.29,-71.298,fx/sftlf (%),True,42.056,-72.0,63.4,100.0,False
+MRI-ESM2-0,Chicago,41.875,-87.621,fx/sftlf (%),True,42.056,-87.75,22.7,100.0,False
+MRI-ESM2-0,Cologne,50.941,6.964,fx/sftlf (%),True,51.028,6.75,17.8,100.0,False
+MRI-ESM2-0,Copenhagen,55.703,12.569,fx/sftlf (%),True,55.514,13.5,62.2,45.74,False
+MRI-ESM2-0,Dubai,25.13,55.192,fx/sftlf (%),True,25.234,55.125,13.3,45.04,False
+MRI-ESM2-0,Eindhoven,51.445,5.48,fx/sftlf (%),True,51.028,5.625,47.5,100.0,False
+MRI-ESM2-0,Frankfurt,50.112,8.653,fx/sftlf (%),True,49.906,9.0,33.8,100.0,False
+MRI-ESM2-0,Gold Coast,-27.965,153.417,fx/sftlf (%),True,-27.476,153.0,68.1,51.4,False
+MRI-ESM2-0,Hamburg,53.561,9.976,fx/sftlf (%),True,53.271,10.125,33.7,100.0,False
+MRI-ESM2-0,Helsinki,60.155,24.952,fx/sftlf (%),True,60.0,24.75,20.6,55.22,False
+MRI-ESM2-0,Honolulu,21.28,-157.836,fx/sftlf (%),True,19.626,-155.25,326.2,60.22,False
+MRI-ESM2-0,London,51.488,-0.064,fx/sftlf (%),True,51.028,0.0,51.4,52.48,False
+MRI-ESM2-0,Madrid,40.431,-3.691,fx/sftlf (%),True,40.934,-3.375,62.0,100.0,False
+MRI-ESM2-0,Mexico City,19.382,-99.163,fx/sftlf (%),True,19.626,-99.0,32.1,100.0,False
+MRI-ESM2-0,New York,40.687,-74.018,fx/sftlf (%),True,40.934,-74.25,33.7,96.89,False
+MRI-ESM2-0,Oslo,59.912,10.733,fx/sftlf (%),True,60.0,11.25,30.4,100.0,False
+MRI-ESM2-0,Paris,48.871,2.294,fx/sftlf (%),True,48.785,2.25,10.1,100.0,False
+MRI-ESM2-0,Prague,50.088,14.421,fx/sftlf (%),True,49.906,14.625,24.9,100.0,False
+MRI-ESM2-0,Rotterdam,51.918,4.48,fx/sftlf (%),True,52.149,4.5,25.8,77.34,False
+MRI-ESM2-0,Singapore,1.29,103.858,fx/sftlf (%),True,1.682,103.5,59.1,60.08,False
+MRI-ESM2-0,Stockholm,59.346,18.081,fx/sftlf (%),True,60.0,18.0,72.9,94.53,False
+MRI-ESM2-0,Sydney,-33.846,151.211,fx/sftlf (%),True,-34.205,150.75,58.4,72.22,False
+MRI-ESM2-0,Valencia,39.458,-0.354,fx/sftlf (%),True,39.813,0.0,49.8,50.0,False
+MRI-ESM2-0,Vienna,48.221,16.388,fx/sftlf (%),True,47.663,16.875,71.9,100.0,False
+MRI-ESM2-0,Warsaw,52.235,21.007,fx/sftlf (%),True,52.149,21.375,26.8,100.0,False
+MRI-ESM2-0,Washington,38.886,-77.065,fx/sftlf (%),True,38.691,-77.625,53.1,100.0,False
+INM-CM5-0,Amsterdam,52.345,4.858,fx/sftlf (%),True,51.75,4.0,88.4,100.0,False
+INM-CM5-0,Athens,38.06,23.852,fx/sftlf (%),True,38.25,22.0,163.3,100.0,False
+INM-CM5-0,Auckland,-36.839,174.779,fx/sftlf (%),True,-38.25,176.0,190.3,100.0,False
+INM-CM5-0,Austin,30.268,-97.743,fx/sftlf (%),True,30.75,-98.0,59.0,100.0,False
+INM-CM5-0,Barcelona,41.39,2.175,fx/sftlf (%),True,42.75,2.0,151.9,100.0,False
+INM-CM5-0,Berlin,52.516,13.366,fx/sftlf (%),True,53.25,14.0,92.1,100.0,False
+INM-CM5-0,Boston,42.29,-71.298,fx/sftlf (%),True,42.75,-72.0,77.0,100.0,False
+INM-CM5-0,Chicago,41.875,-87.621,fx/sftlf (%),True,41.25,-88.0,76.4,100.0,False
+INM-CM5-0,Cologne,50.941,6.964,fx/sftlf (%),True,50.25,6.0,102.6,100.0,False
+INM-CM5-0,Copenhagen,55.703,12.569,fx/sftlf (%),True,56.25,12.0,70.3,100.0,False
+INM-CM5-0,Dubai,25.13,55.192,fx/sftlf (%),True,24.75,56.0,91.8,100.0,False
+INM-CM5-0,Eindhoven,51.445,5.48,fx/sftlf (%),True,51.75,6.0,49.4,100.0,False
+INM-CM5-0,Frankfurt,50.112,8.653,fx/sftlf (%),True,50.25,8.0,49.0,100.0,False
+INM-CM5-0,Gold Coast,-27.965,153.417,fx/sftlf (%),True,-27.75,152.0,141.3,100.0,False
+INM-CM5-0,Hamburg,53.561,9.976,fx/sftlf (%),True,53.25,10.0,34.6,100.0,False
+INM-CM5-0,Helsinki,60.155,24.952,fx/sftlf (%),True,60.75,24.0,84.3,100.0,False
+INM-CM5-0,Honolulu,21.28,-157.836,fx/sftlf (%),True,21.75,-158.0,55.0,0.0,True
+INM-CM5-0,London,51.488,-0.064,fx/sftlf (%),True,51.75,0.0,29.5,100.0,False
+INM-CM5-0,Madrid,40.431,-3.691,fx/sftlf (%),True,39.75,-4.0,80.1,100.0,False
+INM-CM5-0,Mexico City,19.382,-99.163,fx/sftlf (%),True,18.75,-100.0,112.6,100.0,False
+INM-CM5-0,New York,40.687,-74.018,fx/sftlf (%),True,41.25,-74.0,62.6,100.0,False
+INM-CM5-0,Oslo,59.912,10.733,fx/sftlf (%),True,59.25,10.0,84.4,100.0,False
+INM-CM5-0,Paris,48.871,2.294,fx/sftlf (%),True,48.75,2.0,25.4,100.0,False
+INM-CM5-0,Prague,50.088,14.421,fx/sftlf (%),True,50.25,14.0,35.0,100.0,False
+INM-CM5-0,Rotterdam,51.918,4.48,fx/sftlf (%),True,51.75,4.0,37.9,100.0,False
+INM-CM5-0,Singapore,1.29,103.858,fx/sftlf (%),True,0.75,102.0,215.2,100.0,False
+INM-CM5-0,Stockholm,59.346,18.081,fx/sftlf (%),True,59.25,16.0,118.6,100.0,False
+INM-CM5-0,Sydney,-33.846,151.211,fx/sftlf (%),True,-33.75,150.0,112.4,100.0,False
+INM-CM5-0,Valencia,39.458,-0.354,fx/sftlf (%),True,39.75,0.0,44.5,100.0,False
+INM-CM5-0,Vienna,48.221,16.388,fx/sftlf (%),True,48.75,16.0,65.4,100.0,False
+INM-CM5-0,Warsaw,52.235,21.007,fx/sftlf (%),True,51.75,22.0,86.8,100.0,False
+INM-CM5-0,Washington,38.886,-77.065,fx/sftlf (%),True,38.25,-78.0,107.7,100.0,False

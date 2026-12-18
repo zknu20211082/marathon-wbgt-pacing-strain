@@ -1,0 +1,24 @@
+flag_start,flag_dyn_peak,n_runners,n_editions,lrpd25_pct,mean_excess_fade_city_pct,pct_within_start_flag,start_basis
+Green (<18°C),Green (<18°C),3257139,192,20.29,3.18,69.72,Wave-1 Gun Start -> Runner Dynamic Peak
+Green (<18°C),Yellow (18–23°C),1080978,91,26.72,7.11,23.14,Wave-1 Gun Start -> Runner Dynamic Peak
+Green (<18°C),Red (23–28°C),333883,24,38.08,7.65,7.15,Wave-1 Gun Start -> Runner Dynamic Peak
+Yellow (18–23°C),Yellow (18–23°C),84376,13,31.81,7.74,32.33,Wave-1 Gun Start -> Runner Dynamic Peak
+Yellow (18–23°C),Red (23–28°C),176603,10,41.94,11.27,67.67,Wave-1 Gun Start -> Runner Dynamic Peak
+Red (23–28°C),Yellow (18–23°C),4259,1,13.38,,15.14,Wave-1 Gun Start -> Runner Dynamic Peak
+Red (23–28°C),Red (23–28°C),21257,3,27.7,,75.56,Wave-1 Gun Start -> Runner Dynamic Peak
+Red (23–28°C),Black (≥28°C),2617,1,36.57,,9.3,Wave-1 Gun Start -> Runner Dynamic Peak
+Green (<18°C),Green (<18°C),3257139,192,20.29,3.18,71.44,Runner-Own Wave Start -> Runner Dynamic Peak
+Green (<18°C),Yellow (18–23°C),1021163,91,26.61,7.07,22.4,Runner-Own Wave Start -> Runner Dynamic Peak
+Green (<18°C),Red (23–28°C),280699,23,39.57,8.01,6.16,Runner-Own Wave Start -> Runner Dynamic Peak
+Yellow (18–23°C),Yellow (18–23°C),144191,20,30.51,7.75,38.56,Runner-Own Wave Start -> Runner Dynamic Peak
+Yellow (18–23°C),Red (23–28°C),229787,13,39.23,9.33,61.44,Runner-Own Wave Start -> Runner Dynamic Peak
+Red (23–28°C),Yellow (18–23°C),4259,1,13.38,,15.14,Runner-Own Wave Start -> Runner Dynamic Peak
+Red (23–28°C),Red (23–28°C),21257,3,27.7,,75.56,Runner-Own Wave Start -> Runner Dynamic Peak
+Red (23–28°C),Black (≥28°C),2617,1,36.57,,9.3,Runner-Own Wave Start -> Runner Dynamic Peak
+Green (<18°C),Green (<18°C),3296732,192,20.34,3.21,70.56,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Green (<18°C),Yellow (18–23°C),1076348,91,27.09,7.19,23.04,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Green (<18°C),Red (23–28°C),298920,23,38.34,7.52,6.4,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Yellow (18–23°C),Yellow (18–23°C),90345,13,32.23,7.81,34.62,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Yellow (18–23°C),Red (23–28°C),170634,10,42.07,11.46,65.38,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Red (23–28°C),Red (23–28°C),26514,3,25.93,,94.25,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak
+Red (23–28°C),Black (≥28°C),1619,1,33.42,,5.75,Zero-Wave Simultaneous Start -> Zero-Wave Dynamic Peak

@@ -1,0 +1,23 @@
+edition_id,city,year,race_date,timezone,dst_event,utc_offset_start_h,utc_offset_end_h
+130,Frankfurt,2018,2018-10-28,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+131,Frankfurt,2019,2019-10-27,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+132,Frankfurt,2022,2022-10-30,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+133,Frankfurt,2023,2023-10-29,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+134,Frankfurt,2024,2024-10-27,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+135,Frankfurt,2025,2025-10-26,Europe/Berlin,fall_back_25h_kept_standard,2.0,1.0
+196,New York,2008,2008-11-02,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+197,New York,2009,2009-11-01,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+198,New York,2010,2010-11-07,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+199,New York,2011,2011-11-06,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+200,New York,2013,2013-11-03,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+201,New York,2014,2014-11-02,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+202,New York,2015,2015-11-01,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+203,New York,2016,2016-11-06,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+204,New York,2017,2017-11-05,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+205,New York,2018,2018-11-04,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+206,New York,2019,2019-11-03,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+207,New York,2021,2021-11-07,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+208,New York,2022,2022-11-06,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+209,New York,2023,2023-11-05,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+210,New York,2024,2024-11-03,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0
+211,New York,2025,2025-11-02,America/New_York,fall_back_25h_kept_standard,-4.0,-5.0

@@ -1,0 +1,81 @@
+edition_id,city,year,race_date,orig_start,civil_dawn_local,is_halted,scenario,eff_shift_min,n_finishers,mean_dyn_wbgt_c,mean_peak_wbgt_c,pct_peak_ge21,pct_peak_ge23,pred_lrpd25_pct,avoided_per_10k_finishers
+69,Chicago,2007,2007-10-07,08:00,6.41,True,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,24005,25.47,27.39,100.0,100.0,67.08,-0.0
+61,Boston,2021,2021-10-11,09:00,6.39,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,15301,20.35,21.45,91.61,0.0,28.59,-0.0
+36,Berlin,2009,2009-09-20,09:15,6.22,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,34859,22.52,25.96,100.0,99.89,24.71,-0.0
+175,London,2025,2025-04-27,09:30,5.07,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,54504,22.39,24.52,100.0,100.0,28.62,-0.0
+208,New York,2022,2022-11-06,09:10,6.04,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,47518,21.57,22.17,100.0,0.0,37.7,-0.0
+13,Athens,2013,2013-11-10,09:00,6.53,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,8406,19.49,21.13,98.14,0.0,25.48,-0.0
+184,Madrid,2021,2021-09-26,09:00,7.63,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,3168,20.35,22.33,100.0,0.0,27.65,-0.0
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,Status Quo (Model-Reconstructed Observed Start & Waves),0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,24005,25.34,27.39,100.0,100.0,67.06,2.3
+61,Boston,2021,2021-10-11,09:00,6.39,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,15301,20.07,21.4,91.61,0.0,28.35,23.1
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,34859,21.99,25.95,100.0,99.89,24.48,23.1
+175,London,2025,2025-04-27,09:30,5.07,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,54504,22.45,24.52,100.0,100.0,28.62,-0.4
+208,New York,2022,2022-11-06,09:10,6.04,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,47518,21.74,22.17,100.0,0.0,37.72,-1.8
+13,Athens,2013,2013-11-10,09:00,6.53,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,8406,19.25,21.12,98.14,0.0,24.99,49.6
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,3168,20.08,22.33,100.0,0.0,27.35,30.1
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"Pure Wave Compression (Shift=0 min, -50% Spread, Fast-First)",0.0,14544,23.82,25.7,100.0,100.0,49.56,13.4
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,24005,25.36,27.43,100.0,100.0,67.86,-78.1
+61,Boston,2021,2021-10-11,09:00,6.39,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,15301,20.17,21.47,100.0,0.0,28.0,58.2
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,34859,22.11,26.21,100.0,100.0,24.54,16.5
+175,London,2025,2025-04-27,09:30,5.07,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,54504,22.69,24.52,100.0,100.0,28.78,-15.9
+208,New York,2022,2022-11-06,09:10,6.04,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,47518,21.84,22.17,100.0,0.0,37.74,-3.8
+13,Athens,2013,2013-11-10,09:00,6.53,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,8406,19.35,21.14,99.9,0.0,25.33,15.4
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,3168,20.14,22.33,100.0,0.0,27.33,31.6
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"Wave Compression + Inversion (Shift=0, -50%, Slow-First)",0.0,14544,23.82,25.74,100.0,100.0,49.72,-3.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,Earlier Start (-30 min),-30.0,24005,24.74,27.23,100.0,100.0,62.3,477.8
+61,Boston,2021,2021-10-11,09:00,6.39,False,Earlier Start (-30 min),-30.0,15301,19.92,21.24,75.38,0.0,28.19,39.1
+36,Berlin,2009,2009-09-20,09:15,6.22,False,Earlier Start (-30 min),-30.0,34859,21.3,25.54,100.0,95.54,24.34,37.1
+175,London,2025,2025-04-27,09:30,5.07,False,Earlier Start (-30 min),-30.0,54504,22.06,24.49,100.0,100.0,28.42,19.9
+208,New York,2022,2022-11-06,09:10,6.04,False,Earlier Start (-30 min),-30.0,47518,21.6,22.16,100.0,0.0,37.4,30.3
+13,Athens,2013,2013-11-10,09:00,6.53,False,Earlier Start (-30 min),-30.0,8406,18.65,21.06,87.43,0.0,24.64,84.2
+184,Madrid,2021,2021-09-26,09:00,7.63,False,Earlier Start (-30 min),-30.0,3168,19.23,22.33,100.0,0.0,26.55,110.1
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,Earlier Start (-30 min),0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,Earlier Start (-60 min),-60.0,24005,23.93,26.96,100.0,100.0,56.58,1050.2
+61,Boston,2021,2021-10-11,09:00,6.39,False,Earlier Start (-60 min),-60.0,15301,19.4,21.01,73.2,0.0,27.27,131.4
+36,Berlin,2009,2009-09-20,09:15,6.22,False,Earlier Start (-60 min),-60.0,34859,19.88,24.86,98.22,79.1,23.89,82.3
+175,London,2025,2025-04-27,09:30,5.07,False,Earlier Start (-60 min),-60.0,54504,21.4,24.39,100.0,99.38,28.19,42.6
+208,New York,2022,2022-11-06,09:10,6.04,False,Earlier Start (-60 min),-60.0,47518,21.55,22.14,100.0,0.0,37.36,34.2
+13,Athens,2013,2013-11-10,09:00,6.53,False,Earlier Start (-60 min),-60.0,8406,17.58,20.87,75.07,0.0,24.4,108.6
+184,Madrid,2021,2021-09-26,09:00,7.63,False,Earlier Start (-60 min),-60.0,3168,17.89,22.29,99.65,0.0,25.83,181.9
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,Earlier Start (-60 min),0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,Earlier Start (-90 min),-90.0,24005,23.09,26.55,100.0,100.0,52.0,1508.2
+61,Boston,2021,2021-10-11,09:00,6.39,False,Earlier Start (-90 min),-90.0,15301,18.81,20.71,50.28,0.0,26.93,165.7
+36,Berlin,2009,2009-09-20,09:15,6.22,False,Earlier Start (-90 min),-90.0,34859,18.31,23.91,86.09,71.19,23.01,169.8
+175,London,2025,2025-04-27,09:30,5.07,False,Earlier Start (-90 min),-90.0,54504,20.42,24.17,99.96,92.0,28.09,52.9
+208,New York,2022,2022-11-06,09:10,6.04,False,Earlier Start (-90 min),-90.0,47518,21.4,22.11,100.0,0.0,37.12,58.7
+13,Athens,2013,2013-11-10,09:00,6.53,False,Earlier Start (-90 min),-90.0,8406,16.34,20.55,50.07,0.0,23.95,153.1
+184,Madrid,2021,2021-09-26,09:00,7.63,False,Earlier Start (-90 min),-90.0,3168,16.47,21.97,87.63,0.0,25.09,256.2
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,Earlier Start (-90 min),0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-120.0,24005,22.32,25.96,100.0,99.08,48.9,1818.3
+61,Boston,2021,2021-10-11,09:00,6.39,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-180.0,15301,16.98,19.2,25.14,0.0,25.64,294.3
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-195.0,34859,12.57,19.16,25.02,12.45,17.15,755.6
+175,London,2025,2025-04-27,09:30,5.07,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-210.0,54504,14.28,21.25,61.23,50.12,25.38,323.2
+208,New York,2022,2022-11-06,09:10,6.04,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-190.0,47518,20.33,21.81,90.69,0.0,35.59,210.8
+13,Athens,2013,2013-11-10,09:00,6.53,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-180.0,8406,12.32,18.32,10.41,0.0,20.16,532.5
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",-180.0,3168,12.85,18.06,25.19,0.0,18.15,950.0
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"06:00 Start Cap (<=06:00 Local, Unchanged Waves)",0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-96.0,24005,22.94,26.45,100.0,99.93,51.33,1574.7
+61,Boston,2021,2021-10-11,09:00,6.39,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-156.0,15301,17.43,19.64,25.14,0.0,26.0,258.8
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-182.0,34859,13.22,19.83,35.33,20.97,17.86,684.6
+175,London,2025,2025-04-27,09:30,5.07,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-210.0,54504,14.28,21.25,61.23,50.12,25.38,323.2
+208,New York,2022,2022-11-06,09:10,6.04,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-187.0,47518,20.37,21.82,91.79,0.0,35.63,207.6
+13,Athens,2013,2013-11-10,09:00,6.53,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-148.0,8406,13.69,19.4,25.03,0.0,21.75,373.3
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",-82.0,3168,16.84,22.08,91.73,0.0,25.34,231.1
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"Daylight-Safe Cap (max(06:00, Civil Dawn), Unchanged Waves)",0.0,14544,23.88,25.75,100.0,100.0,49.69,-0.0
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,24005,23.77,26.92,100.0,100.0,55.4,1167.6
+61,Boston,2021,2021-10-11,09:00,6.39,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,15301,18.87,20.84,50.28,0.0,26.9,168.8
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,34859,19.11,24.58,98.22,79.1,23.82,89.1
+175,London,2025,2025-04-27,09:30,5.07,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,54504,21.05,24.39,100.0,99.38,28.19,42.9
+208,New York,2022,2022-11-06,09:10,6.04,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,47518,21.56,22.14,100.0,0.0,37.3,40.2
+13,Athens,2013,2013-11-10,09:00,6.53,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,8406,17.15,20.86,70.06,0.0,24.37,110.8
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"Combined (-60 min + 50% Waves, Fast-First)",-60.0,3168,17.48,22.29,99.65,0.0,25.79,185.6
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"Combined (-60 min + 50% Waves, Fast-First)",0.0,14544,23.82,25.7,100.0,100.0,49.56,13.4
+69,Chicago,2007,2007-10-07,08:00,6.41,True,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,24005,23.79,26.96,100.0,100.0,55.28,1179.7
+61,Boston,2021,2021-10-11,09:00,6.39,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,15301,18.94,21.17,87.89,0.0,27.49,109.3
+36,Berlin,2009,2009-09-20,09:15,6.22,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,34859,19.18,24.88,100.0,96.59,24.29,41.7
+175,London,2025,2025-04-27,09:30,5.07,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,54504,21.43,24.51,100.0,100.0,28.23,38.8
+208,New York,2022,2022-11-06,09:10,6.04,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,47518,21.69,22.17,100.0,0.0,37.73,-2.5
+13,Athens,2013,2013-11-10,09:00,6.53,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,8406,17.25,21.02,83.81,0.0,24.52,96.4
+184,Madrid,2021,2021-09-26,09:00,7.63,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",-60.0,3168,17.58,22.33,100.0,0.0,25.96,169.0
+163,Honolulu,2023,2023-12-10,05:00,6.57,False,"Combined Adaptation (-60 min + 50% Waves, Slow-First)",0.0,14544,23.82,25.74,100.0,100.0,49.72,-3.0

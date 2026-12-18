@@ -1,0 +1,30 @@
+alert_rate_old_pct,alert_rate_new_pct,sens_old_pct,sens_new_pct,spec_old_pct,spec_new_pct,nri_events_pct,nri_ev_ci_lo,nri_ev_ci_hi,nri_nonevents_pct,nri_ne_ci_lo,nri_ne_ci_hi,total_nri_pct,nri_ci_low_pct,nri_ci_high_pct,p_boot_two_sided,stratum,comparison,is_matched_rate,p_holm_matched
+5.83,34.35,9.14,44.25,95.21,68.76,35.1,21.36,47.33,-26.45,-35.46,-16.43,8.65,3.44,14.89,0.004,All Recreational,Nominal Threshold: Dynamic Peak >=18°C vs Static Start >=18°C (Unmatched Alert Rate),False,
+5.83,23.1,9.14,32.31,95.21,79.79,23.17,13.17,32.79,-15.42,-21.6,-8.55,7.75,3.52,13.18,0.002,All Recreational,Nominal Threshold: Dynamic Mean >=18°C vs Static Start >=18°C (Unmatched Alert Rate),False,
+5.83,5.83,9.14,8.91,95.21,95.14,-0.23,-5.27,5.01,-0.07,-3.35,3.35,-0.3,-2.72,2.51,0.814,All Recreational,Matched Alert Rate (5.8%): Dynamic Peak >=24.3°C vs Static Start >=18°C,True,1.0
+5.83,5.83,9.14,9.18,95.21,95.22,0.04,-3.3,4.21,0.01,-2.5,2.44,0.05,-1.29,2.01,0.912,All Recreational,Matched Alert Rate (5.8%): Dynamic Mean >=22.0°C vs Static Start >=18°C,True,1.0
+23.22,23.1,29.38,32.31,78.72,79.79,2.93,-8.27,12.05,1.08,-6.07,11.04,4.01,0.49,8.15,0.028,All Recreational,"Matched Alert Rate (Ladder Tier>=3, 23.1%): Dynamic Mean >=18.0°C vs Static Start >=13.8°C",True,0.252
+10.42,10.42,14.36,17.07,90.82,91.67,2.71,-5.6,11.15,0.85,-3.25,5.8,3.56,-0.82,8.6,0.13,All Recreational,Matched Alert Rate (10.4%): Dynamic Peak >=23.1°C vs Static Start >=16.0°C,True,0.64
+10.42,10.42,14.36,16.39,90.82,91.45,2.03,-3.55,7.13,0.64,-2.34,5.06,2.67,0.07,6.17,0.042,All Recreational,Matched Alert Rate (10.4%): Dynamic Mean >=20.6°C vs Static Start >=16.0°C,True,0.336
+20.01,20.01,25.17,29.11,81.61,82.84,3.93,-8.79,15.66,1.23,-6.74,11.09,5.17,0.15,10.83,0.046,All Recreational,Matched Alert Rate (20.0%): Dynamic Peak >=20.5°C vs Static Start >=14.1°C,True,0.336
+20.01,20.01,25.17,29.0,81.61,82.81,3.83,-6.94,13.64,1.2,-5.15,9.62,5.03,0.4,10.42,0.042,All Recreational,Matched Alert Rate (20.0%): Dynamic Mean >=18.5°C vs Static Start >=14.1°C,True,0.336
+30.61,30.61,36.0,40.7,71.08,72.55,4.71,-7.89,16.18,1.48,-7.37,10.86,6.18,1.89,10.13,0.01,All Recreational,Matched Alert Rate (30.6%): Dynamic Peak >=18.9°C vs Static Start >=12.9°C,True,0.1
+30.61,30.61,36.0,40.33,71.08,72.44,4.33,-4.65,13.05,1.36,-5.11,7.7,5.69,2.26,9.02,0.002,All Recreational,Matched Alert Rate (30.6%): Dynamic Mean >=16.8°C vs Static Start >=12.9°C,True,0.022
+5.83,5.83,10.13,11.37,95.52,95.91,1.24,-4.47,6.65,0.39,-1.94,3.39,1.63,-1.41,4.87,0.296,All Recreational,OOF LCO Model Matched Rate (5.8%): Dynamic LGB vs Static Start LGB,True,0.888
+20.0,20.0,31.77,34.31,83.69,84.49,2.54,-8.34,11.72,0.8,-4.96,8.42,3.33,-1.01,7.23,0.128,All Recreational,OOF LCO Model Matched Rate (20.0%): Dynamic LGB vs Static Start LGB,True,0.64
+3.14,26.5,6.09,35.82,97.38,75.13,29.74,19.74,39.43,-22.24,-29.91,-14.97,7.5,2.75,12.16,0.004,Fast (<4:45/km),Nominal Dynamic Peak >=18°C vs Static Start >=18°C,False,
+3.14,3.14,6.09,4.7,97.38,97.13,-1.38,-5.95,3.13,-0.24,-3.01,2.57,-1.63,-3.77,0.72,0.168,Fast (<4:45/km),Tier-Specific Static>=18°C Rate (3.1%): Dynamic Peak >=23.8°C vs Static Start >=18°C,True,
+20.34,20.34,29.17,29.02,81.22,81.19,-0.14,-6.56,6.18,-0.03,-5.35,6.13,-0.17,-2.08,2.36,0.994,Fast (<4:45/km),Within-Tier Matched (20.3%): Dynamic Mean >=16.5°C vs Static Start >=13.6°C,True,
+30.15,30.15,37.6,39.99,71.16,71.58,2.39,-4.58,10.07,0.42,-6.54,6.44,2.81,0.81,5.0,0.004,Fast (<4:45/km),Within-Tier Matched (30.1%): Dynamic Mean >=15.4°C vs Static Start >=12.8°C,True,
+3.67,30.54,6.26,40.07,97.01,71.93,33.8,21.49,44.66,-25.07,-33.27,-16.81,8.73,3.22,14.33,0.004,Moderate (4:45–5:30),Nominal Dynamic Peak >=18°C vs Static Start >=18°C,False,
+3.67,3.67,6.26,5.59,97.01,96.83,-0.68,-5.25,3.92,-0.18,-2.89,2.89,-0.85,-2.82,1.47,0.474,Moderate (4:45–5:30),Tier-Specific Static>=18°C Rate (3.7%): Dynamic Peak >=24.0°C vs Static Start >=18°C,True,
+20.22,20.22,26.46,27.86,81.39,81.76,1.4,-8.78,10.73,0.36,-5.99,9.38,1.77,-1.63,6.28,0.314,Moderate (4:45–5:30),Within-Tier Matched (20.2%): Dynamic Mean >=17.5°C vs Static Start >=13.9°C,True,
+30.45,30.45,36.1,39.9,71.01,72.0,3.8,-4.9,15.25,0.99,-7.4,7.25,4.79,1.11,8.88,0.008,Moderate (4:45–5:30),Within-Tier Matched (30.5%): Dynamic Mean >=16.2°C vs Static Start >=12.8°C,True,
+4.79,35.13,7.0,44.04,96.05,68.25,37.05,22.79,49.31,-27.79,-37.69,-17.24,9.25,4.24,14.58,0.002,Mid-Pack (5:30–6:15),Nominal Dynamic Peak >=18°C vs Static Start >=18°C,False,
+4.79,4.79,7.0,6.9,96.05,96.01,-0.1,-5.47,5.32,-0.04,-3.19,3.62,-0.14,-2.61,2.69,0.906,Mid-Pack (5:30–6:15),Tier-Specific Static>=18°C Rate (4.8%): Dynamic Peak >=24.3°C vs Static Start >=18°C,True,
+20.44,20.45,25.06,27.61,81.31,82.28,2.55,-8.25,12.96,0.97,-5.8,9.58,3.52,-0.88,9.01,0.136,Mid-Pack (5:30–6:15),Within-Tier Matched (20.4%): Dynamic Mean >=18.5°C vs Static Start >=14.0°C,True,
+30.38,30.38,34.75,38.84,71.28,72.84,4.09,-6.78,15.77,1.55,-6.78,8.84,5.65,1.45,9.89,0.008,Mid-Pack (5:30–6:15),Within-Tier Matched (30.4%): Dynamic Mean >=17.4°C vs Static Start >=12.9°C,True,
+10.12,41.2,13.75,49.5,91.31,62.07,35.75,20.0,50.9,-29.24,-40.9,-15.89,6.51,0.05,12.83,0.05,Slow (>6:15/km),Nominal Dynamic Peak >=18°C vs Static Start >=18°C,False,
+10.12,10.12,13.75,13.98,91.31,91.4,0.23,-5.81,7.09,0.09,-4.79,4.5,0.32,-3.0,3.77,0.814,Slow (>6:15/km),Tier-Specific Static>=18°C Rate (10.1%): Dynamic Peak >=24.3°C vs Static Start >=18°C,True,
+20.04,20.04,23.7,27.2,81.41,82.79,3.5,-6.33,13.19,1.38,-5.32,9.24,4.88,0.92,11.26,0.02,Slow (>6:15/km),Within-Tier Matched (20.0%): Dynamic Mean >=20.5°C vs Static Start >=14.6°C,True,
+30.22,30.22,34.26,38.55,71.38,73.07,4.29,-8.12,15.68,1.69,-7.13,12.86,5.98,2.11,10.7,0.006,Slow (>6:15/km),Within-Tier Matched (30.2%): Dynamic Mean >=18.6°C vs Static Start >=13.5°C,True,
