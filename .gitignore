@@ -1,0 +1,26 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Raw Pace Notes CORE corpus (download separately, see data/raw/README_RAW_DATA.md)
+data/raw/*
+!data/raw/README_RAW_DATA.md
+
+# Large record-level files rebuilt locally by steps 01-03 (about 0.75 GB in total)
+data/processed/marathon_splits_clean.parquet
+data/processed/runner_exposure_outcomes.parquet
+data/processed/dnf_records_clean.parquet
+
+# Regenerated figures
+outputs/figures/
+outputs/figures_journal/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

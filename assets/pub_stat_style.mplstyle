@@ -1,0 +1,71 @@
+# Publication Statistical Graphics Style Sheet (JASA / AOAS / JCGS / JRSS / CSDA)
+# Enforce native print scale (zero LaTeX rescaling distortion) and crisp visual hierarchy.
+
+figure.facecolor: white
+figure.edgecolor: white
+figure.dpi: 150
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.04
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+# Typography (print-ready sizes: 7.5-9.5 pt at physical column width)
+font.family: sans-serif
+font.sans-serif: Arial, DejaVu Sans, Helvetica, Liberation Sans
+mathtext.fontset: dejavusans
+font.size: 8.5
+axes.titlesize: 9.0
+axes.titleweight: bold
+axes.titlepad: 6.0
+axes.labelsize: 8.5
+axes.labelcolor: "#1F2937"
+axes.labelpad: 4.5
+xtick.labelsize: 7.8
+ytick.labelsize: 7.8
+xtick.color: "#374151"
+ytick.color: "#374151"
+legend.fontsize: 7.6
+legend.title_fontsize: 8.0
+
+# Axes, Spines & Subtle Grid Hierarchy
+axes.facecolor: white
+axes.edgecolor: "#4B5563"
+axes.linewidth: 0.70
+axes.spines.top: False
+axes.spines.right: False
+axes.axisbelow: True
+axes.grid: True
+axes.grid.axis: both
+grid.color: "#E5E7EB"
+grid.linewidth: 0.45
+grid.linestyle: -
+
+# Ticks
+xtick.major.size: 3.0
+xtick.major.width: 0.65
+xtick.minor.size: 1.8
+xtick.minor.width: 0.45
+xtick.direction: out
+ytick.major.size: 3.0
+ytick.major.width: 0.65
+ytick.minor.size: 1.8
+ytick.minor.width: 0.45
+ytick.direction: out
+
+# Lines & Markers
+lines.linewidth: 1.50
+lines.markersize: 4.8
+lines.markeredgewidth: 0.75
+patch.linewidth: 0.65
+
+# Clean Legends
+legend.frameon: False
+legend.borderpad: 0.25
+legend.handlelength: 1.8
+legend.handletextpad: 0.5
+legend.columnspacing: 1.1
+
+# Curated Focal-Sapphire & Okabe-Ito Statistical Color Cycle
+axes.prop_cycle: cycler('color', ['1D4ED8', 'B45309', '0F766E', '6D28D9', '4B5563', 'BE123C', '0369A1'])

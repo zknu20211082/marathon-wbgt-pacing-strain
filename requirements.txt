@@ -1,0 +1,26 @@
+# Python 3.11.7 / reference CPU environment
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+pyarrow==14.0.2
+scikit-learn==1.9.0
+statsmodels==0.14.0
+patsy==0.5.3
+lightgbm==4.6.0
+lwbgt==1.3.0
+pytz==2023.3.post1
+tzdata==2023.3
+requests==2.31.0
+# Climate inputs, including the optional live HTTP/Zarr path
+xarray==2023.6.0
+fsspec==2023.10.0
+aiohttp==3.9.3
+dask==2023.11.0
+zarr==2.18.7
+numcodecs==0.15.2
+cftime==1.6.6.1
+# Figures, including the editable PowerPoint version of Fig. 1
+matplotlib==3.8.0
+Pillow==10.2.0
+lxml==4.9.3
+python-pptx==1.0.2

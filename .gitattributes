@@ -1,0 +1,5 @@
+# Keep data files byte-identical across platforms (no line-ending conversion)
+*.parquet binary
+*.png binary
+*.csv -text
+data/processed/models/* -text
